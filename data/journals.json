@@ -256,6 +256,151 @@
     }
   },
   {
+    "id": "ijeei",
+    "name": "Indonesian Journal of Electrical Engineering and Informatics (IJEEI)",
+    "publisher": "IAES Indonesian Section (Universitas Ahmad Dahlan)",
+    "pissn": "",
+    "eissn": "2089-3272",
+    "scope": "Teknik elektro, komputer, dan informatika: elektronika, telekomunikasi, sistem kendali, komputasi, sistem cerdas, pengolahan sinyal, dan aplikasi biomedis.",
+    "rank": 1,
+    "frequency": {
+      "count": 4,
+      "months": [
+        "Maret",
+        "Juni",
+        "September",
+        "Desember"
+      ],
+      "verified": true
+    },
+    "apc": {
+      "status": "unknown",
+      "amount": "",
+      "note": "Biaya publikasi tidak dicantumkan di laman resmi jurnal; konfirmasi langsung ke editor.",
+      "verified": false
+    },
+    "links": {
+      "official": "https://section.iaesonline.com/index.php/IJEEI",
+      "sinta": "https://sinta.kemdiktisaintek.go.id/journals/profile/1095"
+    }
+  },
+  {
+    "id": "commit",
+    "name": "CommIT (Communication and Information Technology) Journal",
+    "publisher": "Bina Nusantara University",
+    "pissn": "1979-2484",
+    "eissn": "2460-7010",
+    "scope": "Internet of Things, elektronika, rekayasa perangkat lunak, teknologi seluler, robotika, basis data, information engineering, metodologi sistem informasi, e-business, dan e-government.",
+    "rank": 1,
+    "frequency": {
+      "count": 2,
+      "months": [
+        "Mei",
+        "Oktober"
+      ],
+      "verified": true
+    },
+    "apc": {
+      "status": "paid",
+      "amount": "IDR 2.000.000 / USD 150",
+      "note": "Tidak ada biaya submission; APC dibayar setelah artikel diterima.",
+      "verified": true
+    },
+    "links": {
+      "official": "https://journal.binus.ac.id/index.php/commit",
+      "sinta": "https://sinta.kemdiktisaintek.go.id/journals/profile/915",
+      "doaj": "https://doaj.org/toc/2460-7010"
+    }
+  },
+  {
+    "id": "beei",
+    "name": "Bulletin of Electrical Engineering and Informatics (BEEI)",
+    "publisher": "Institute of Advanced Engineering and Science (IAES) bekerja sama dengan Intelektual Pustaka Media Utama (IPMU)",
+    "pissn": "2089-3191",
+    "eissn": "2302-9285",
+    "scope": "Teknik elektro, elektronika, instrumentasi, kendali, robotika, telekomunikasi, teknik komputer, ilmu komputer, sistem informasi, dan informatika.",
+    "rank": 1,
+    "frequency": {
+      "count": 6,
+      "months": [
+        "Februari",
+        "April",
+        "Juni",
+        "Agustus",
+        "Oktober",
+        "Desember"
+      ],
+      "verified": true
+    },
+    "apc": {
+      "status": "paid",
+      "amount": "USD 435",
+      "note": "Penulis kolaborasi USD 435; penulis tunggal USD 870. Halaman lebih dari 8 dikenai USD 50 per halaman.",
+      "verified": true
+    },
+    "links": {
+      "official": "https://beei.org/index.php/EEI",
+      "sinta": "https://sinta.kemdiktisaintek.go.id/journals/profile/681"
+    }
+  },
+  {
+    "id": "ijpeds",
+    "name": "International Journal of Power Electronics and Drive Systems (IJPEDS)",
+    "publisher": "Institute of Advanced Engineering and Science (IAES)",
+    "pissn": "2088-8694",
+    "eissn": "2722-256X",
+    "scope": "Elektronika daya dan sistem penggerak: konverter, inverter, kendali motor, energi terbarukan, penyimpanan energi, dan aplikasi sistem tenaga.",
+    "rank": 1,
+    "frequency": {
+      "count": 4,
+      "months": [
+        "Maret",
+        "Juni",
+        "September",
+        "Desember"
+      ],
+      "verified": true
+    },
+    "apc": {
+      "status": "paid",
+      "amount": "USD 395",
+      "note": "Penulis tunggal USD 890. Halaman tambahan USD 50 per halaman (kolaborasi) atau USD 100 (tunggal).",
+      "verified": true
+    },
+    "links": {
+      "official": "https://ijpeds.iaescore.com/index.php/IJPEDS",
+      "sinta": "https://sinta.kemdiktisaintek.go.id/journals/profile/690"
+    }
+  },
+  {
+    "id": "ijres",
+    "name": "International Journal of Reconfigurable and Embedded Systems (IJRES)",
+    "publisher": "Institute of Advanced Engineering and Science (IAES) bekerja sama dengan Intelektual Pustaka Media Utama (IPMU)",
+    "pissn": "2089-4864",
+    "eissn": "2722-2608",
+    "scope": "Sistem rekonfigurab dan tertanam: FPGA/SoC, desain digital, arsitektur komputer, elektronika terapan, serta integrasi perangkat keras dan lunak.",
+    "rank": 1,
+    "frequency": {
+      "count": 3,
+      "months": [
+        "Maret",
+        "Juli",
+        "November"
+      ],
+      "verified": true
+    },
+    "apc": {
+      "status": "paid",
+      "amount": "USD 395",
+      "note": "Tidak ada biaya submission (USD 0).",
+      "verified": true
+    },
+    "links": {
+      "official": "https://ijres.iaescore.com/index.php/IJRES",
+      "sinta": "https://sinta.kemdiktisaintek.go.id/journals/profile/8332"
+    }
+  },
+  {
     "id": "resti",
     "name": "Jurnal RESTI (Rekayasa Sistem dan Teknologi Informasi)",
     "publisher": "Ikatan Ahli Informatika Indonesia (IAII)",
@@ -822,6 +967,92 @@
     "links": {
       "official": "https://journal.uinjkt.ac.id/index.php/ti",
       "sinta": "https://sinta.kemdiktisaintek.go.id/journals/profile/3038"
+    }
+  },
+  {
+    "id": "jtisi",
+    "name": "Jurnal Testing dan Implementasi Sistem Informasi (JTISI)",
+    "publisher": "Lembaga Riset dan Inovasi Al-Matani",
+    "pissn": "",
+    "eissn": "2986-7991",
+    "scope": "Pengujian dan implementasi sistem informasi: UI/UX, basis data, data mining, big data, ERP, sistem informasi manajemen, DSS, business intelligence, dan transformasi digital.",
+    "rank": 2,
+    "frequency": {
+      "count": 2,
+      "months": [
+        "Juni",
+        "Desember"
+      ],
+      "verified": true
+    },
+    "apc": {
+      "status": "paid",
+      "amount": "IDR 4.000.000 / IDR 5.000.000",
+      "note": "IDR 4.000.000 untuk penulis Indonesia yang berkolaborasi dengan penulis internasional; IDR 5.000.000 untuk penulis Indonesia.",
+      "verified": true
+    },
+    "links": {
+      "official": "https://journal.al-matani.com/index.php/jtisi",
+      "sinta": "https://sinta.kemdiktisaintek.go.id/journals/profile/15427"
+    }
+  },
+  {
+    "id": "ijccs",
+    "name": "IJCCS (Indonesian Journal of Computing and Cybernetics Systems)",
+    "publisher": "Indonesian Computer, Electronics and Instrumentation Support Society (IndoCEISS) bekerja sama dengan Departemen Ilmu Komputer dan Elektronika, FMIPA, Universitas Gadjah Mada",
+    "pissn": "1978-1520",
+    "eissn": "2460-7258",
+    "scope": "Kecerdasan komputasional dan sistem sibernetika: logika fuzzy, jaringan saraf, algoritma genetika dan evolusi, sistem hibrida, pembelajaran mesin, serta sistem terdistribusi.",
+    "rank": 2,
+    "frequency": {
+      "count": 4,
+      "months": [
+        "Januari",
+        "April",
+        "Juli",
+        "Oktober"
+      ],
+      "verified": true,
+      "note": "Arsip 2025–2026 menunjukkan 4 terbitan per tahun; halaman kebijakan lama masih menyebut 2x per tahun."
+    },
+    "apc": {
+      "status": "paid",
+      "amount": "IDR 1.300.000",
+      "note": "IDR 1.100.000 untuk mahasiswa Departemen Ilmu Komputer dan Elektronika FMIPA UGM atau anggota IndoCEISS; waiver tersedia.",
+      "verified": true
+    },
+    "links": {
+      "official": "https://jurnal.ugm.ac.id/ijccs",
+      "sinta": "https://sinta.kemdiktisaintek.go.id/journals/profile/1075"
+    }
+  },
+  {
+    "id": "jentik",
+    "name": "JENTIK: Jurnal Pendidikan Teknologi Informasi dan Komunikasi",
+    "publisher": "CV. Media Inti Teknologi",
+    "pissn": "",
+    "eissn": "2963-1963",
+    "scope": "Pendidikan teknologi informasi dan komunikasi: e-learning, teknologi pembelajaran inovatif, integrasi TIK dalam kurikulum, dan media pembelajaran digital.",
+    "rank": 2,
+    "frequency": {
+      "count": 3,
+      "months": [
+        "April",
+        "Agustus",
+        "Desember"
+      ],
+      "verified": true,
+      "note": "Berlaku mulai Vol. 5 (2026); sebelumnya 2x per tahun."
+    },
+    "apc": {
+      "status": "paid",
+      "amount": "IDR 3.000.000 / USD 175",
+      "note": "Tidak ada biaya submission. Penulis dari luar Indonesia dinyatakan bebas biaya publikasi; konfirmasi ke editor.",
+      "verified": true
+    },
+    "links": {
+      "official": "https://ejournal.1001tutorial.com/index.php/jentik",
+      "sinta": "https://sinta.kemdiktisaintek.go.id/journals/profile/15461"
     }
   },
   {

@@ -5,7 +5,7 @@ Situs statis minimalis berisi daftar jurnal informatika Indonesia yang terakredi
 fokus ruang lingkup, frekuensi terbit beserta bulannya, biaya publikasi (APC), dan
 tautan resmi.
 
-Data diperbarui **11 Desember 2026, 03.21 WIB** (47 jurnal).
+Data diperbarui **11 Desember 2026, 03.54 WIB** (55 jurnal).
 
 ## Menjalankan
 
@@ -52,7 +52,7 @@ node scripts/build-data.mjs
 
 ```json
 {
-  "updatedAt": "2026-12-11T03:21:13+07:00",
+  "updatedAt": "2026-12-11T03:54:07+07:00",
   "timezone": "Asia/Jakarta",
   "timezoneLabel": "WIB"
 }
@@ -90,10 +90,10 @@ node scripts/build-data.mjs
 
 ## Cakupan
 
-Total **47 jurnal**, dengan penambahan terbaru difokuskan pada SINTA 1–2.
+Total **55 jurnal**, dengan penambahan terbaru difokuskan pada SINTA 1-2.
 
-- **SINTA 1 (9):** JOIN, IJECE, IJEECS, IJ-AI, JRC, TELKOMNIKA, Register, IJAIN, JICTRA
-- **SINTA 2 (20):** RESTI, JTIIK, JNTETI, JUITA, MATRIK, Kinetik, Lontar, JITK, ELTIKOM, Khazanah, Inovatif, JISEBI, EMITTER, JSINBIS, JIKI, JIKSI, JJKK, JUTIF, Teknimedia, JTI UIN Jakarta
+- **SINTA 1 (14):** JOIN, IJECE, IJEECS, IJ-AI, JRC, TELKOMNIKA, Register, IJAIN, JICTRA, IJEEI, CommIT, BEEI, IJPEDS, IJRES
+- **SINTA 2 (23):** RESTI, JTIIK, JNTETI, JUITA, MATRIK, Kinetik, Lontar, JITK, ELTIKOM, Khazanah, Inovatif, JISEBI, EMITTER, JSINBIS, JIKI, JIKSI, JJKK, JUTIF, Teknimedia, JTI UIN Jakarta, JTISI, IJCCS, JENTIK
 - **SINTA 3 (10):** JuTISI, JUTI, JISKa, SISTEMASI, Infokom, JIKO, JTSI, IKOMTI, Biner, Computer Journal
 - **SINTA 4 (8):** JATIKA, JATI, Komtika, Sinus, Infotek, JIMP, JurTI, JSISFOTEK
 
