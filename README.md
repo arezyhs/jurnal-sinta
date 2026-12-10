@@ -5,7 +5,7 @@ Situs statis minimalis berisi daftar jurnal informatika Indonesia yang terakredi
 fokus ruang lingkup, frekuensi terbit beserta bulannya, biaya publikasi (APC), dan
 tautan resmi.
 
-Data diperbarui **11 Desember 2026, 03.18 WIB** (47 jurnal).
+Data diperbarui **11 Desember 2026, 03.21 WIB** (47 jurnal).
 
 ## Menjalankan
 
@@ -50,7 +50,7 @@ node scripts/build-data.mjs
 
 ```json
 {
-  "updatedAt": "2026-12-11T03:18:59+07:00",
+  "updatedAt": "2026-12-11T03:21:13+07:00",
   "timezone": "Asia/Jakarta",
   "timezoneLabel": "WIB"
 }

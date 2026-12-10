@@ -284,7 +284,8 @@ window.JOURNALS = [
     },
     "links": {
       "official": "https://jurnal.iaii.or.id/index.php/RESTI",
-      "doaj": "https://doaj.org/toc/2580-0760"
+      "doaj": "https://doaj.org/toc/2580-0760",
+      "sinta": "https://sinta.kemdiktisaintek.go.id/journals/profile/3999"
     }
   },
   {
@@ -315,7 +316,8 @@ window.JOURNALS = [
     },
     "links": {
       "official": "https://jtiik.ub.ac.id/index.php/jtiik",
-      "doaj": "https://doaj.org/toc/2355-7699"
+      "doaj": "https://doaj.org/toc/2355-7699",
+      "sinta": "https://sinta.kemdiktisaintek.go.id/journals/profile/1093"
     }
   },
   {
@@ -343,7 +345,8 @@ window.JOURNALS = [
       "verified": true
     },
     "links": {
-      "official": "https://journal.ugm.ac.id/v3/JNTETI"
+      "official": "https://journal.ugm.ac.id/v3/JNTETI",
+      "sinta": "https://sinta.kemdiktisaintek.go.id/journals/profile/831"
     }
   },
   {
@@ -370,7 +373,8 @@ window.JOURNALS = [
       "verified": true
     },
     "links": {
-      "official": "https://jurnalnasional.ump.ac.id/index.php/JUITA"
+      "official": "https://jurnalnasional.ump.ac.id/index.php/JUITA",
+      "sinta": "https://sinta.kemdiktisaintek.go.id/journals/profile/1153"
     }
   },
   {
@@ -397,7 +401,8 @@ window.JOURNALS = [
       "verified": true
     },
     "links": {
-      "official": "https://journal.universitasbumigora.ac.id/index.php/matrik"
+      "official": "https://journal.universitasbumigora.ac.id/index.php/matrik",
+      "sinta": "https://sinta.kemdiktisaintek.go.id/journals/profile/3962"
     }
   },
   {
@@ -452,7 +457,8 @@ window.JOURNALS = [
       "verified": true
     },
     "links": {
-      "official": "https://ejournal3.unud.ac.id/index.php/lontar"
+      "official": "https://ejournal3.unud.ac.id/index.php/lontar",
+      "sinta": "https://sinta.kemdiktisaintek.go.id/journals/profile/1082"
     }
   },
   {
@@ -480,7 +486,8 @@ window.JOURNALS = [
       "verified": true
     },
     "links": {
-      "official": "https://ejournal.nusamandiri.ac.id/index.php/jitk"
+      "official": "https://ejournal.nusamandiri.ac.id/index.php/jitk",
+      "sinta": "https://sinta.kemdiktisaintek.go.id/journals/profile/5133"
     }
   },
   {
@@ -506,7 +513,8 @@ window.JOURNALS = [
       "verified": true
     },
     "links": {
-      "official": "https://eltikom.poliban.ac.id/index.php/eltikom"
+      "official": "https://eltikom.poliban.ac.id/index.php/eltikom",
+      "sinta": "https://sinta.kemdiktisaintek.go.id/journals/profile/4087"
     }
   },
   {
@@ -533,7 +541,8 @@ window.JOURNALS = [
     },
     "links": {
       "official": "https://journals.ums.ac.id/index.php/khif",
-      "doaj": "https://doaj.org/toc/2477-698X"
+      "doaj": "https://doaj.org/toc/2477-698X",
+      "sinta": "https://sinta.kemdiktisaintek.go.id/journals/profile/89"
     }
   },
   {
@@ -559,7 +568,8 @@ window.JOURNALS = [
       "verified": false
     },
     "links": {
-      "official": "https://ejournal.uika-bogor.ac.id/index.php/INOVA-TIF"
+      "official": "https://ejournal.uika-bogor.ac.id/index.php/INOVA-TIF",
+      "sinta": "https://sinta.kemdiktisaintek.go.id/journals/profile/8309"
     }
   },
   {
@@ -839,7 +849,8 @@ window.JOURNALS = [
       "verified": true
     },
     "links": {
-      "official": "https://journal.maranatha.edu/index.php/jutisi"
+      "official": "https://journal.maranatha.edu/index.php/jutisi",
+      "sinta": "https://sinta.kemdiktisaintek.go.id/journals/profile/3410"
     }
   },
   {
@@ -865,7 +876,8 @@ window.JOURNALS = [
       "verified": true
     },
     "links": {
-      "official": "https://juti.if.its.ac.id/index.php/juti"
+      "official": "https://juti.if.its.ac.id/index.php/juti",
+      "sinta": "https://sinta.kemdiktisaintek.go.id/journals/profile/15363"
     }
   },
   {
@@ -893,7 +905,8 @@ window.JOURNALS = [
     },
     "links": {
       "official": "https://ejournal.uin-suka.ac.id/saintek/JISKA",
-      "doaj": "https://doaj.org/toc/2527-5836"
+      "doaj": "https://doaj.org/toc/2527-5836",
+      "sinta": "https://sinta.kemdiktisaintek.go.id/journals/profile/3521"
     }
   },
   {
@@ -929,7 +942,8 @@ window.JOURNALS = [
       "verified": true
     },
     "links": {
-      "official": "https://sistemasi.ftik.unisi.ac.id/index.php/stmsi"
+      "official": "https://sistemasi.ftik.unisi.ac.id/index.php/stmsi",
+      "sinta": "https://sinta.kemdiktisaintek.go.id/journals/profile/3323"
     }
   },
   {
@@ -952,7 +966,8 @@ window.JOURNALS = [
       "verified": false
     },
     "links": {
-      "official": "https://ejournal.gunadarma.ac.id/index.php/infokom"
+      "official": "https://ejournal.gunadarma.ac.id/index.php/infokom",
+      "sinta": "https://sinta.kemdiktisaintek.go.id/journals/profile/6701"
     }
   },
   {
@@ -979,7 +994,8 @@ window.JOURNALS = [
       "verified": true
     },
     "links": {
-      "official": "https://ejournal.unkhair.ac.id/index.php/jiko"
+      "official": "https://ejournal.unkhair.ac.id/index.php/jiko",
+      "sinta": "https://sinta.kemdiktisaintek.go.id/journals/profile/9861"
     }
   },
   {
@@ -1002,7 +1018,8 @@ window.JOURNALS = [
       "verified": false
     },
     "links": {
-      "official": "https://openjournal.unpam.ac.id/index.php/JTSI"
+      "official": "https://openjournal.unpam.ac.id/index.php/JTSI",
+      "sinta": "https://sinta.kemdiktisaintek.go.id/journals/profile/10336"
     }
   },
   {
@@ -1055,7 +1072,8 @@ window.JOURNALS = [
       "verified": true
     },
     "links": {
-      "official": "https://ojs.unsiq.ac.id/index.php/biner"
+      "official": "https://ojs.unsiq.ac.id/index.php/biner",
+      "sinta": "https://sinta.kemdiktisaintek.go.id/journals/profile/15561"
     }
   },
   {
@@ -1109,7 +1127,8 @@ window.JOURNALS = [
       "verified": true
     },
     "links": {
-      "official": "https://jim.teknokrat.ac.id/index.php/informatika"
+      "official": "https://jim.teknokrat.ac.id/index.php/informatika",
+      "sinta": "https://sinta.kemdiktisaintek.go.id/journals/profile/13376"
     }
   },
   {
@@ -1161,7 +1180,8 @@ window.JOURNALS = [
       "verified": true
     },
     "links": {
-      "official": "https://journal.unimma.ac.id/index.php/komtika"
+      "official": "https://journal.unimma.ac.id/index.php/komtika",
+      "sinta": "https://sinta.kemdiktisaintek.go.id/journals/profile/7494"
     }
   },
   {
@@ -1210,7 +1230,8 @@ window.JOURNALS = [
       "verified": true
     },
     "links": {
-      "official": "https://e-journal.hamzanwadi.ac.id/index.php/infotek"
+      "official": "https://e-journal.hamzanwadi.ac.id/index.php/infotek",
+      "sinta": "https://sinta.kemdiktisaintek.go.id/journals/profile/7721"
     }
   },
   {
@@ -1233,7 +1254,8 @@ window.JOURNALS = [
       "verified": false
     },
     "links": {
-      "official": "https://jurnal.unmerpas.ac.id/index.php/informatika"
+      "official": "https://jurnal.unmerpas.ac.id/index.php/informatika",
+      "sinta": "https://sinta.kemdiktisaintek.go.id/journals/profile/7281"
     }
   },
   {
@@ -1288,7 +1310,7 @@ window.JOURNALS = [
 ];
 
 window.JOURNALS_META = {
-  "updatedAt": "2026-12-11T03:18:59+07:00",
+  "updatedAt": "2026-12-11T03:21:13+07:00",
   "timezone": "Asia/Jakarta",
   "timezoneLabel": "WIB"
 };
