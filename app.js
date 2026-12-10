@@ -133,6 +133,26 @@
     });
   }
 
+  function renderUpdated() {
+    var meta = window.JOURNALS_META;
+    var el = document.getElementById("updated");
+    if (!meta || !meta.updatedAt || !el) return;
+    var d = new Date(meta.updatedAt);
+    if (isNaN(d.getTime())) return;
+
+    var tz = meta.timezone || "Asia/Jakarta";
+    var label = meta.timezoneLabel || "WIB";
+    var datePart = new Intl.DateTimeFormat("id-ID", {
+      timeZone: tz, weekday: "long", day: "numeric", month: "long", year: "numeric"
+    }).format(d);
+    var timePart = new Intl.DateTimeFormat("id-ID", {
+      timeZone: tz, hour: "2-digit", minute: "2-digit", hour12: false
+    }).format(d).replace(":", ".");
+
+    el.textContent = datePart + ", " + timePart + " " + label;
+    el.setAttribute("datetime", meta.updatedAt);
+  }
+
   els.q.addEventListener("input", function (e) {
     state.query = e.target.value.trim().toLowerCase();
     render();
@@ -145,6 +165,7 @@
     });
   });
 
+  renderUpdated();
   fillStats();
   render();
 })();

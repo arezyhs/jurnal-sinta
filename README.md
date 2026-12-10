@@ -5,7 +5,7 @@ Situs statis minimalis berisi daftar jurnal informatika Indonesia yang terakredi
 fokus ruang lingkup, frekuensi terbit beserta bulannya, biaya publikasi (APC), dan
 tautan resmi.
 
-Data diperbarui **Desember 2026**.
+Data diperbarui **11 Desember 2026, 03.18 WIB** (47 jurnal).
 
 ## Menjalankan
 
@@ -33,15 +33,27 @@ untuk konsumsi ulang.
 ├── app.js
 ├── data/
 │   ├── journals.json   # sumber data utama
-│   └── journals.js     # hasil generate dari journals.json
-├── scripts/            # scraper & utilitas verifikasi
+│   ├── meta.json       # waktu pembaruan (updatedAt) & zona waktu
+│   └── journals.js     # hasil generate dari journals.json + meta.json
+├── scripts/            # scraper, verifikasi, dan build data
 └── scrape/             # cache halaman mentah hasil scraping
 ```
 
-Setelah mengubah `data/journals.json`, buat ulang `data/journals.js`:
+Setelah mengubah `data/journals.json` atau `data/meta.json`, buat ulang
+`data/journals.js`:
 
 ```bash
-node -e "const fs=require('fs');const d=JSON.parse(fs.readFileSync('data/journals.json','utf8'));fs.writeFileSync('data/journals.js','window.JOURNALS = '+JSON.stringify(d,null,2)+';\n')"
+node scripts/build-data.mjs
+```
+
+`meta.json` mengatur label **“Terakhir diperbarui”** yang tampil di header situs:
+
+```json
+{
+  "updatedAt": "2026-12-11T03:18:59+07:00",
+  "timezone": "Asia/Jakarta",
+  "timezoneLabel": "WIB"
+}
 ```
 
 ## Skema data
@@ -76,8 +88,10 @@ node -e "const fs=require('fs');const d=JSON.parse(fs.readFileSync('data/journal
 
 ## Cakupan
 
-- **SINTA 1 (6):** JOIN, IJECE, IJEECS, IJ-AI, JRC, TELKOMNIKA
-- **SINTA 2 (11):** RESTI, JTIIK, JNTETI, JUITA, MATRIK, Kinetik, Lontar, JITK, ELTIKOM, Khazanah, Inovatif
+Total **47 jurnal**, dengan penambahan terbaru difokuskan pada SINTA 1–2.
+
+- **SINTA 1 (9):** JOIN, IJECE, IJEECS, IJ-AI, JRC, TELKOMNIKA, Register, IJAIN, JICTRA
+- **SINTA 2 (20):** RESTI, JTIIK, JNTETI, JUITA, MATRIK, Kinetik, Lontar, JITK, ELTIKOM, Khazanah, Inovatif, JISEBI, EMITTER, JSINBIS, JIKI, JIKSI, JJKK, JUTIF, Teknimedia, JTI UIN Jakarta
 - **SINTA 3 (10):** JuTISI, JUTI, JISKa, SISTEMASI, Infokom, JIKO, JTSI, IKOMTI, Biner, Computer Journal
 - **SINTA 4 (8):** JATIKA, JATI, Komtika, Sinus, Infotek, JIMP, JurTI, JSISFOTEK
 

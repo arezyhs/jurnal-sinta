@@ -7,7 +7,14 @@
     "eissn": "2527-9165",
     "scope": "Sistem informasi, rekayasa perangkat lunak, jaringan komputer, kecerdasan buatan, dan teknologi informasi.",
     "rank": 1,
-    "frequency": { "count": 2, "months": ["Juni", "Desember"], "verified": true },
+    "frequency": {
+      "count": 2,
+      "months": [
+        "Juni",
+        "Desember"
+      ],
+      "verified": true
+    },
     "apc": {
       "status": "paid",
       "amount": "IDR 5.000.000 / USD 325",
@@ -27,7 +34,18 @@
     "eissn": "2722-2578",
     "scope": "Teknik elektro, elektronika, komputer, informatika, dan sistem cerdas.",
     "rank": 1,
-    "frequency": { "count": 6, "months": ["Februari", "April", "Juni", "Agustus", "Oktober", "Desember"], "verified": true },
+    "frequency": {
+      "count": 6,
+      "months": [
+        "Februari",
+        "April",
+        "Juni",
+        "Agustus",
+        "Oktober",
+        "Desember"
+      ],
+      "verified": true
+    },
     "apc": {
       "status": "paid",
       "amount": "USD 215 / USD 420",
@@ -47,7 +65,24 @@
     "eissn": "2502-4760",
     "scope": "Teknik elektro, sistem tenaga, elektronika, telekomunikasi, komputer, dan informatika.",
     "rank": 1,
-    "frequency": { "count": 12, "months": ["Januari", "Februari", "Maret", "April", "Mei", "Juni", "Juli", "Agustus", "September", "Oktober", "November", "Desember"], "verified": true },
+    "frequency": {
+      "count": 12,
+      "months": [
+        "Januari",
+        "Februari",
+        "Maret",
+        "April",
+        "Mei",
+        "Juni",
+        "Juli",
+        "Agustus",
+        "September",
+        "Oktober",
+        "November",
+        "Desember"
+      ],
+      "verified": true
+    },
     "apc": {
       "status": "paid",
       "amount": "USD 225 / USD 450",
@@ -67,7 +102,18 @@
     "eissn": "2252-8938",
     "scope": "Kecerdasan buatan, pembelajaran mesin, logika fuzzy, jaringan saraf, dan aplikasinya.",
     "rank": 1,
-    "frequency": { "count": 6, "months": ["Februari", "April", "Juni", "Agustus", "Oktober", "Desember"], "verified": true },
+    "frequency": {
+      "count": 6,
+      "months": [
+        "Februari",
+        "April",
+        "Juni",
+        "Agustus",
+        "Oktober",
+        "Desember"
+      ],
+      "verified": true
+    },
     "apc": {
       "status": "paid",
       "amount": "USD 475 / USD 950",
@@ -87,7 +133,11 @@
     "eissn": "2715-5072",
     "scope": "Robotika, sistem kontrol, otomasi, mekatronika, dan sistem cerdas.",
     "rank": 1,
-    "frequency": { "count": 6, "months": [], "verified": true },
+    "frequency": {
+      "count": 6,
+      "months": [],
+      "verified": true
+    },
     "apc": {
       "status": "paid",
       "amount": "USD 700",
@@ -107,7 +157,11 @@
     "eissn": "2302-9293",
     "scope": "Telekomunikasi, komputasi, elektronika, kontrol, dan teknologi informasi.",
     "rank": 1,
-    "frequency": { "count": 6, "months": [], "verified": true },
+    "frequency": {
+      "count": 6,
+      "months": [],
+      "verified": true
+    },
     "apc": {
       "status": "paid",
       "amount": "IDR 2.500.000 / USD 149",
@@ -120,6 +174,88 @@
     }
   },
   {
+    "id": "register",
+    "name": "Register: Jurnal Ilmiah Teknologi Sistem Informasi",
+    "publisher": "Fakultas Sains dan Teknologi, Universitas Pesantren Tinggi Darul 'Ulum (Unipdu)",
+    "pissn": "2503-0477",
+    "eissn": "2502-3357",
+    "scope": "Sistem informasi enterprise, manajemen SI, data engineering dan business intelligence, infrastruktur TI, serta keamanan informasi.",
+    "rank": 1,
+    "frequency": {
+      "count": 2,
+      "months": [
+        "Januari",
+        "Juli"
+      ],
+      "verified": true
+    },
+    "apc": {
+      "status": "paid",
+      "amount": "USD 500",
+      "note": "Berlaku untuk naskah yang terbit mulai 1 Juli 2026. Fast track USD 1.000 (USD 100 saat submit + USD 900 saat LoA).",
+      "verified": true
+    },
+    "links": {
+      "official": "http://journal.unipdu.ac.id/index.php/register",
+      "sinta": "https://sinta.kemdiktisaintek.go.id/journals/profile/1911"
+    }
+  },
+  {
+    "id": "ijain",
+    "name": "International Journal of Advances in Intelligent Informatics (IJAIN)",
+    "publisher": "Universitas Ahmad Dahlan",
+    "pissn": "2442-6571",
+    "eissn": "2548-3161",
+    "scope": "Kecerdasan buatan, pembelajaran mesin, penambangan data, visi komputer, pemrosesan bahasa alami, dan sistem cerdas.",
+    "rank": 1,
+    "frequency": {
+      "count": 4,
+      "months": [
+        "Februari",
+        "Mei",
+        "Agustus",
+        "November"
+      ],
+      "verified": true
+    },
+    "apc": {
+      "status": "paid",
+      "amount": "USD 555",
+      "note": "Biaya proses PayPal/transfer 6%. Waiver dapat diajukan ke editor saat submission.",
+      "verified": true
+    },
+    "links": {
+      "official": "http://ijain.org/index.php/IJAIN",
+      "sinta": "https://sinta.kemdiktisaintek.go.id/journals/profile/1017",
+      "doaj": "https://doaj.org/toc/2548-3161"
+    }
+  },
+  {
+    "id": "jictra",
+    "name": "Journal of ICT Research and Applications",
+    "publisher": "Institut Teknologi Bandung (ITB Journal Publisher)",
+    "pissn": "2337-5787",
+    "eissn": "2338-5499",
+    "scope": "Teknologi informasi dan komunikasi: teori informasi, pengolahan sinyal, elektronika, jaringan, telekomunikasi, komputasi bergerak, multimedia, dan rekayasa perangkat lunak.",
+    "rank": 1,
+    "frequency": {
+      "count": 3,
+      "months": [],
+      "verified": false
+    },
+    "apc": {
+      "status": "paid",
+      "amount": "USD 150",
+      "note": "Nominal menurut catatan DOAJ; konfirmasi ulang di laman biaya penulis.",
+      "verified": false
+    },
+    "links": {
+      "official": "https://journals.itb.ac.id/index.php/jictra",
+      "sinta": "https://sinta.kemdiktisaintek.go.id/journals/profile/686",
+      "doaj": "https://doaj.org/toc/2338-5499"
+    }
+  },
+  {
     "id": "resti",
     "name": "Jurnal RESTI (Rekayasa Sistem dan Teknologi Informasi)",
     "publisher": "Ikatan Ahli Informatika Indonesia (IAII)",
@@ -127,7 +263,18 @@
     "eissn": "2580-0760",
     "scope": "Rekayasa perangkat lunak, sistem informasi, jaringan, keamanan, dan kecerdasan buatan.",
     "rank": 2,
-    "frequency": { "count": 6, "months": ["Februari", "April", "Juni", "Agustus", "Oktober", "Desember"], "verified": true },
+    "frequency": {
+      "count": 6,
+      "months": [
+        "Februari",
+        "April",
+        "Juni",
+        "Agustus",
+        "Oktober",
+        "Desember"
+      ],
+      "verified": true
+    },
     "apc": {
       "status": "paid",
       "amount": "IDR 5.000.000 / USD 500",
@@ -147,7 +294,18 @@
     "eissn": "2528-6579",
     "scope": "Teknologi informasi dan ilmu komputer: sistem informasi, rekayasa perangkat lunak, data, dan multimedia.",
     "rank": 2,
-    "frequency": { "count": 6, "months": ["Februari", "April", "Juni", "Agustus", "Oktober", "Desember"], "verified": true },
+    "frequency": {
+      "count": 6,
+      "months": [
+        "Februari",
+        "April",
+        "Juni",
+        "Agustus",
+        "Oktober",
+        "Desember"
+      ],
+      "verified": true
+    },
     "apc": {
       "status": "paid",
       "amount": "IDR 1.000.000",
@@ -167,7 +325,16 @@
     "eissn": "2460-5719",
     "scope": "Teknik elektro, telekomunikasi, kendali, komputer, dan teknologi informasi.",
     "rank": 2,
-    "frequency": { "count": 4, "months": ["Februari", "Mei", "Agustus", "November"], "verified": true },
+    "frequency": {
+      "count": 4,
+      "months": [
+        "Februari",
+        "Mei",
+        "Agustus",
+        "November"
+      ],
+      "verified": true
+    },
     "apc": {
       "status": "paid",
       "amount": "IDR 1.500.000 / USD 200",
@@ -186,7 +353,15 @@
     "eissn": "2579-8901",
     "scope": "Informatika, sistem informasi, rekayasa perangkat lunak, jaringan, dan multimedia.",
     "rank": 2,
-    "frequency": { "count": 3, "months": ["Maret", "Juli", "November"], "verified": true },
+    "frequency": {
+      "count": 3,
+      "months": [
+        "Maret",
+        "Juli",
+        "November"
+      ],
+      "verified": true
+    },
     "apc": {
       "status": "paid",
       "amount": "IDR 2.000.000 / USD 130",
@@ -205,7 +380,15 @@
     "eissn": "2476-9843",
     "scope": "Manajemen, teknik informatika, dan rekayasa komputer.",
     "rank": 2,
-    "frequency": { "count": 3, "months": ["Maret", "Juli", "November"], "verified": true },
+    "frequency": {
+      "count": 3,
+      "months": [
+        "Maret",
+        "Juli",
+        "November"
+      ],
+      "verified": true
+    },
     "apc": {
       "status": "paid",
       "amount": "USD 148 / IDR 2.500.000",
@@ -224,7 +407,16 @@
     "eissn": "2503-2267",
     "scope": "Teknologi game, sistem informasi, jaringan komputer, komputasi, elektronika, dan kontrol.",
     "rank": 2,
-    "frequency": { "count": 4, "months": ["Februari", "Mei", "Agustus", "November"], "verified": true },
+    "frequency": {
+      "count": 4,
+      "months": [
+        "Februari",
+        "Mei",
+        "Agustus",
+        "November"
+      ],
+      "verified": true
+    },
     "apc": {
       "status": "paid",
       "amount": "IDR 1.500.000",
@@ -243,7 +435,15 @@
     "eissn": "2541-5832",
     "scope": "Ilmu komputer dan teknologi informasi.",
     "rank": 2,
-    "frequency": { "count": 3, "months": ["April", "Agustus", "Desember"], "verified": true },
+    "frequency": {
+      "count": 3,
+      "months": [
+        "April",
+        "Agustus",
+        "Desember"
+      ],
+      "verified": true
+    },
     "apc": {
       "status": "free",
       "amount": "Gratis / IDR 2.000.000",
@@ -262,7 +462,16 @@
     "eissn": "2527-4864",
     "scope": "Ilmu pengetahuan dan teknologi komputer: sistem informasi, teknik komputer, dan rekayasa perangkat lunak.",
     "rank": 2,
-    "frequency": { "count": 4, "months": ["Februari", "Mei", "Agustus", "November"], "verified": true },
+    "frequency": {
+      "count": 4,
+      "months": [
+        "Februari",
+        "Mei",
+        "Agustus",
+        "November"
+      ],
+      "verified": true
+    },
     "apc": {
       "status": "paid",
       "amount": "IDR 2.000.000",
@@ -281,7 +490,14 @@
     "eissn": "2598-3288",
     "scope": "Teknik elektro, teknologi informasi, dan komputer.",
     "rank": 2,
-    "frequency": { "count": 2, "months": ["Juni", "Desember"], "verified": true },
+    "frequency": {
+      "count": 2,
+      "months": [
+        "Juni",
+        "Desember"
+      ],
+      "verified": true
+    },
     "apc": {
       "status": "paid",
       "amount": "IDR 1.500.000",
@@ -300,7 +516,14 @@
     "eissn": "2621-038X",
     "scope": "Ilmu komputer dan informatika.",
     "rank": 2,
-    "frequency": { "count": 2, "months": ["April", "Oktober"], "verified": true },
+    "frequency": {
+      "count": 2,
+      "months": [
+        "April",
+        "Oktober"
+      ],
+      "verified": true
+    },
     "apc": {
       "status": "paid",
       "amount": "IDR 200.000 + IDR 800.000",
@@ -320,7 +543,14 @@
     "eissn": "2654-5519",
     "scope": "Sistem informasi, rekayasa perangkat lunak, jaringan komputer, kecerdasan buatan, dan sistem informasi geografis.",
     "rank": 2,
-    "frequency": { "count": 2, "months": ["Juni", "Desember"], "verified": true },
+    "frequency": {
+      "count": 2,
+      "months": [
+        "Juni",
+        "Desember"
+      ],
+      "verified": true
+    },
     "apc": {
       "status": "unknown",
       "amount": "Belum terverifikasi",
@@ -332,6 +562,259 @@
     }
   },
   {
+    "id": "jisebi",
+    "name": "Journal of Information Systems Engineering and Business Intelligence (JISEBI)",
+    "publisher": "Fakultas Sains dan Teknologi, Universitas Airlangga",
+    "pissn": "2598-6333",
+    "eissn": "2443-2555",
+    "scope": "Rekayasa sistem informasi, business intelligence, analitik data, tata kelola TI, dan transformasi digital.",
+    "rank": 2,
+    "frequency": {
+      "count": 3,
+      "months": [
+        "Februari",
+        "Juni",
+        "Oktober"
+      ],
+      "verified": true
+    },
+    "apc": {
+      "status": "paid",
+      "amount": "IDR 7.770.000",
+      "note": "Termasuk PPN, untuk naskah yang masuk setelah 5 Maret 2026 atau terbit di Vol. 13. Sebelumnya IDR 3.330.000 termasuk PPN.",
+      "verified": true
+    },
+    "links": {
+      "official": "https://e-journal.unair.ac.id/JISEBI",
+      "sinta": "https://sinta.kemdiktisaintek.go.id/journals/profile/151",
+      "doaj": "https://doaj.org/toc/2443-2555"
+    }
+  },
+  {
+    "id": "emitter",
+    "name": "EMITTER International Journal of Engineering Technology",
+    "publisher": "Politeknik Elektronika Negeri Surabaya (PENS)",
+    "pissn": "2355-391X",
+    "eissn": "2443-1168",
+    "scope": "Teknik elektro, elektronika, informatika, mekatronika, energi, dan teknologi terapan.",
+    "rank": 2,
+    "frequency": {
+      "count": 2,
+      "months": [
+        "Juni",
+        "Desember"
+      ],
+      "verified": true
+    },
+    "apc": {
+      "status": "paid",
+      "amount": "IDR 1.750.000 / USD 150",
+      "note": "Tambahan halaman berlebih IDR 100.000 / USD 10 per halaman.",
+      "verified": true
+    },
+    "links": {
+      "official": "https://emitter.pens.ac.id/index.php/emitter",
+      "sinta": "https://sinta.kemdiktisaintek.go.id/journals/profile/1071",
+      "doaj": "https://doaj.org/toc/2443-1168"
+    }
+  },
+  {
+    "id": "jsinbis",
+    "name": "JSINBIS: Jurnal Sistem Informasi Bisnis",
+    "publisher": "Magister Sistem Informasi, Sekolah Pascasarjana, Universitas Diponegoro",
+    "pissn": "2088-3587",
+    "eissn": "2502-2377",
+    "scope": "Sistem informasi bisnis, e-business, analitik data, tata kelola TI, dan manajemen rantai pasok.",
+    "rank": 2,
+    "frequency": {
+      "count": 3,
+      "months": [
+        "Januari",
+        "Mei",
+        "September"
+      ],
+      "verified": true
+    },
+    "apc": {
+      "status": "paid",
+      "amount": "IDR 3.000.000",
+      "note": "Berlaku sejak 2025 dan dibayar setelah naskah dinyatakan diterima.",
+      "verified": true
+    },
+    "links": {
+      "official": "https://ejournal.undip.ac.id/index.php/jsinbis",
+      "sinta": "https://sinta.kemdiktisaintek.go.id/journals/profile/1074"
+    }
+  },
+  {
+    "id": "jiki",
+    "name": "Jurnal Ilmu Komputer dan Informasi (JIKI)",
+    "publisher": "Fakultas Ilmu Komputer, Universitas Indonesia",
+    "pissn": "2088-7051",
+    "eissn": "2502-9274",
+    "scope": "Ilmu komputer dan informasi: kecerdasan buatan, sistem informasi, jaringan, rekayasa perangkat lunak, dan komputasi terapan.",
+    "rank": 2,
+    "frequency": {
+      "count": 2,
+      "months": [
+        "Februari",
+        "Juni"
+      ],
+      "verified": true
+    },
+    "apc": {
+      "status": "free",
+      "amount": "",
+      "note": "Tidak ada biaya untuk naskah yang dikirim maupun diterbitkan.",
+      "verified": true
+    },
+    "links": {
+      "official": "https://jiki.cs.ui.ac.id/index.php/jiki",
+      "sinta": "https://sinta.kemdiktisaintek.go.id/journals/profile/906"
+    }
+  },
+  {
+    "id": "jiksi",
+    "name": "Jurnal Ilmu Komputer dan Sistem Informasi (JIKSI)",
+    "publisher": "Institute of Information Technology and Social Science (IITSS)",
+    "pissn": "",
+    "eissn": "2721-1193",
+    "scope": "Ilmu komputer dan sistem informasi: AI, data science, SI, rekayasa perangkat lunak, keamanan siber, IoT, dan cloud computing.",
+    "rank": 2,
+    "frequency": {
+      "count": 3,
+      "months": [
+        "Mei–Juni",
+        "Agustus–September",
+        "November–Desember"
+      ],
+      "verified": true
+    },
+    "apc": {
+      "status": "unknown",
+      "amount": "",
+      "note": "Biaya publikasi belum dicantumkan di situs resmi.",
+      "verified": false
+    },
+    "links": {
+      "official": "https://iitss.or.id/ojs/index.php/jiksi",
+      "sinta": "https://sinta.kemdiktisaintek.go.id/journals/profile/15388"
+    }
+  },
+  {
+    "id": "jjkk",
+    "name": "Jurnal Jaringan Komputer dan Keamanan (JJKK)",
+    "publisher": "Institute of Information Technology and Social Science (IITSS)",
+    "pissn": "2721-7655",
+    "eissn": "2721-3951",
+    "scope": "Jaringan komputer, keamanan siber, arsitektur dan protokol jaringan, forensik digital, serta infrastruktur digital.",
+    "rank": 2,
+    "frequency": {
+      "count": 3,
+      "months": [
+        "Mei",
+        "September",
+        "Desember"
+      ],
+      "verified": true
+    },
+    "apc": {
+      "status": "free",
+      "amount": "",
+      "note": "Penerbitan gratis; penulis dapat dikenai biaya jika tidak merapikan format sesuai catatan editor.",
+      "verified": true
+    },
+    "links": {
+      "official": "https://iitss.or.id/ojs/index.php/jjkk",
+      "sinta": "https://sinta.kemdiktisaintek.go.id/journals/profile/15387"
+    }
+  },
+  {
+    "id": "jutif",
+    "name": "Jurnal Teknik Informatika (JUTIF)",
+    "publisher": "Program Studi Informatika, Universitas Jenderal Soedirman",
+    "pissn": "2723-3863",
+    "eissn": "2723-3871",
+    "scope": "Informatika, sistem informasi, ilmu komputer, rekayasa perangkat lunak, jaringan komputer, dan algoritma.",
+    "rank": 2,
+    "frequency": {
+      "count": 6,
+      "months": [
+        "Februari",
+        "April",
+        "Juni",
+        "Agustus",
+        "Oktober",
+        "Desember"
+      ],
+      "verified": true
+    },
+    "apc": {
+      "status": "paid",
+      "amount": "IDR 1.500.000 / USD 100",
+      "note": "IDR 1.500.000 untuk penulis domestik; USD 100 untuk penulis pertama dari luar Indonesia.",
+      "verified": true
+    },
+    "links": {
+      "official": "http://jutif.if.unsoed.ac.id/index.php/jurnal",
+      "sinta": "https://sinta.kemdiktisaintek.go.id/journals/profile/8538"
+    }
+  },
+  {
+    "id": "teknimedia",
+    "name": "Jurnal Teknimedia: Teknologi Informasi dan Multimedia",
+    "publisher": "STMIK Syaikh Zainuddin Nahdlatul Wathan Anjani",
+    "pissn": "2722-6263",
+    "eissn": "2722-6271",
+    "scope": "Teknologi informasi, multimedia, rekayasa perangkat lunak, jaringan, dan sistem informasi.",
+    "rank": 2,
+    "frequency": {
+      "count": 2,
+      "months": [
+        "Juni",
+        "Desember"
+      ],
+      "verified": true
+    },
+    "apc": {
+      "status": "free",
+      "amount": "",
+      "note": "Akses terbuka dan tidak memungut biaya publikasi.",
+      "verified": true
+    },
+    "links": {
+      "official": "https://jurnal.stmiksznw.ac.id/index.php/teknimedia",
+      "sinta": "https://sinta.kemdiktisaintek.go.id/journals/profile/10328"
+    }
+  },
+  {
+    "id": "ti-uinjkt",
+    "name": "Jurnal Teknik Informatika (JTI)",
+    "publisher": "Program Studi Teknik Informatika, UIN Syarif Hidayatullah Jakarta",
+    "pissn": "1979-9160",
+    "eissn": "2549-7901",
+    "scope": "Ilmu komputer, teknik informatika, rekayasa perangkat lunak, kecerdasan buatan, data science, jaringan komputer, dan sistem informasi.",
+    "rank": 2,
+    "frequency": {
+      "count": 2,
+      "months": [
+        "April",
+        "Oktober"
+      ],
+      "verified": true
+    },
+    "apc": {
+      "status": "paid",
+      "amount": "IDR 2.500.000",
+      "note": "Tidak ada biaya submission; biaya publikasi dibayar setelah naskah diterima.",
+      "verified": true
+    },
+    "links": {
+      "official": "https://journal.uinjkt.ac.id/index.php/ti",
+      "sinta": "https://sinta.kemdiktisaintek.go.id/journals/profile/3038"
+    }
+  },
+  {
     "id": "jutisi",
     "name": "JuTISI (Jurnal Teknik Informatika dan Sistem Informasi)",
     "publisher": "Universitas Kristen Maranatha",
@@ -339,7 +822,15 @@
     "eissn": "2443-2229",
     "scope": "Teknik informatika dan sistem informasi.",
     "rank": 3,
-    "frequency": { "count": 3, "months": ["April", "Agustus", "Desember"], "verified": true },
+    "frequency": {
+      "count": 3,
+      "months": [
+        "April",
+        "Agustus",
+        "Desember"
+      ],
+      "verified": true
+    },
     "apc": {
       "status": "free",
       "amount": "Gratis",
@@ -358,7 +849,14 @@
     "eissn": "2406-8535",
     "scope": "Teknologi informasi, ilmu komputer, sistem informasi, jaringan, dan visi komputer.",
     "rank": 3,
-    "frequency": { "count": 2, "months": ["Januari", "Juli"], "verified": true },
+    "frequency": {
+      "count": 2,
+      "months": [
+        "Januari",
+        "Juli"
+      ],
+      "verified": true
+    },
     "apc": {
       "status": "free",
       "amount": "Gratis",
@@ -377,7 +875,15 @@
     "eissn": "2528-0074",
     "scope": "Informatika, ilmu komputer, dan teknologi informasi.",
     "rank": 3,
-    "frequency": { "count": 3, "months": ["Januari", "Mei", "September"], "verified": true },
+    "frequency": {
+      "count": 3,
+      "months": [
+        "Januari",
+        "Mei",
+        "September"
+      ],
+      "verified": true
+    },
     "apc": {
       "status": "paid",
       "amount": "IDR 500.000 / USD 50",
@@ -397,7 +903,24 @@
     "eissn": "2540-9719",
     "scope": "Sistem informasi dan teknologi informasi.",
     "rank": 3,
-    "frequency": { "count": 12, "months": ["Januari", "Februari", "Maret", "April", "Mei", "Juni", "Juli", "Agustus", "September", "Oktober", "November", "Desember"], "verified": true },
+    "frequency": {
+      "count": 12,
+      "months": [
+        "Januari",
+        "Februari",
+        "Maret",
+        "April",
+        "Mei",
+        "Juni",
+        "Juli",
+        "Agustus",
+        "September",
+        "Oktober",
+        "November",
+        "Desember"
+      ],
+      "verified": true
+    },
     "apc": {
       "status": "paid",
       "amount": "IDR 1.500.000 / USD 100",
@@ -416,7 +939,11 @@
     "eissn": "2089-8045",
     "scope": "Informatika komputer.",
     "rank": 3,
-    "frequency": { "count": 3, "months": [], "verified": false },
+    "frequency": {
+      "count": 3,
+      "months": [],
+      "verified": false
+    },
     "apc": {
       "status": "unknown",
       "amount": "Belum terverifikasi",
@@ -435,7 +962,15 @@
     "eissn": "2656-1948",
     "scope": "Sistem cerdas, pengolahan citra, sistem komputer, informatika sosial, forensik digital, data mining, HCI, machine learning, NLP, VR, dan e-learning.",
     "rank": 3,
-    "frequency": { "count": 3, "months": ["April", "Agustus", "Desember"], "verified": true },
+    "frequency": {
+      "count": 3,
+      "months": [
+        "April",
+        "Agustus",
+        "Desember"
+      ],
+      "verified": true
+    },
     "apc": {
       "status": "paid",
       "amount": "IDR 600.000 / USD 50",
@@ -454,7 +989,11 @@
     "eissn": "2654-4229",
     "scope": "Teknologi sistem informasi dan aplikasi.",
     "rank": 3,
-    "frequency": { "count": null, "months": [], "verified": false },
+    "frequency": {
+      "count": null,
+      "months": [],
+      "verified": false
+    },
     "apc": {
       "status": "unknown",
       "amount": "Belum terverifikasi",
@@ -473,7 +1012,15 @@
     "eissn": null,
     "scope": "Ilmu komputer, sistem informasi, dan teknologi informasi.",
     "rank": 3,
-    "frequency": { "count": 3, "months": ["Februari", "Juni", "Oktober"], "verified": true },
+    "frequency": {
+      "count": 3,
+      "months": [
+        "Februari",
+        "Juni",
+        "Oktober"
+      ],
+      "verified": true
+    },
     "apc": {
       "status": "paid",
       "amount": "IDR 600.000",
@@ -492,7 +1039,14 @@
     "eissn": "2828-0229",
     "scope": "Informatika dan komputer.",
     "rank": 3,
-    "frequency": { "count": 2, "months": ["Januari", "Juli"], "verified": true },
+    "frequency": {
+      "count": 2,
+      "months": [
+        "Januari",
+        "Juli"
+      ],
+      "verified": true
+    },
     "apc": {
       "status": "paid",
       "amount": "IDR 500.000",
@@ -511,7 +1065,14 @@
     "eissn": "2964-6219",
     "scope": "Ilmu komputer, arsitektur komputer dan jaringan, serta interaksi manusia-komputer.",
     "rank": 3,
-    "frequency": { "count": 2, "months": ["Februari", "Agustus"], "verified": true },
+    "frequency": {
+      "count": 2,
+      "months": [
+        "Februari",
+        "Agustus"
+      ],
+      "verified": true
+    },
     "apc": {
       "status": "paid",
       "amount": "IDR 650.000 / USD 60",
@@ -530,7 +1091,16 @@
     "eissn": "2797-2011",
     "scope": "Informatika dan rekayasa perangkat lunak.",
     "rank": 4,
-    "frequency": { "count": 4, "months": ["Maret", "Juni", "September", "Desember"], "verified": true },
+    "frequency": {
+      "count": 4,
+      "months": [
+        "Maret",
+        "Juni",
+        "September",
+        "Desember"
+      ],
+      "verified": true
+    },
     "apc": {
       "status": "free",
       "amount": "Gratis",
@@ -549,7 +1119,14 @@
     "eissn": "2655-6839",
     "scope": "Teknologi dan informasi.",
     "rank": 4,
-    "frequency": { "count": 2, "months": ["Maret", "September"], "verified": true },
+    "frequency": {
+      "count": 2,
+      "months": [
+        "Maret",
+        "September"
+      ],
+      "verified": true
+    },
     "apc": {
       "status": "paid",
       "amount": "IDR 1.000.000",
@@ -568,7 +1145,14 @@
     "eissn": "2580-734X",
     "scope": "Komputasi dan informatika.",
     "rank": 4,
-    "frequency": { "count": 2, "months": ["Mei", "November"], "verified": true },
+    "frequency": {
+      "count": 2,
+      "months": [
+        "Mei",
+        "November"
+      ],
+      "verified": true
+    },
     "apc": {
       "status": "paid",
       "amount": "IDR 500.000",
@@ -587,7 +1171,11 @@
     "eissn": "2548-4028",
     "scope": "Ilmu komputer dan informatika.",
     "rank": 4,
-    "frequency": { "count": null, "months": [], "verified": false },
+    "frequency": {
+      "count": null,
+      "months": [],
+      "verified": false
+    },
     "apc": {
       "status": "paid",
       "amount": "IDR 500.000",
@@ -606,7 +1194,14 @@
     "eissn": "2614-8773",
     "scope": "Informatika, rekayasa perangkat lunak, multimedia, jaringan, data mining, image processing, computer vision, mikrokontroler, robotika, dan IoT.",
     "rank": 4,
-    "frequency": { "count": 2, "months": ["Januari", "Juli"], "verified": true },
+    "frequency": {
+      "count": 2,
+      "months": [
+        "Januari",
+        "Juli"
+      ],
+      "verified": true
+    },
     "apc": {
       "status": "paid",
       "amount": "IDR 400.000",
@@ -625,7 +1220,11 @@
     "eissn": "2503-1945",
     "scope": "Informatika.",
     "rank": 4,
-    "frequency": { "count": null, "months": [], "verified": false },
+    "frequency": {
+      "count": null,
+      "months": [],
+      "verified": false
+    },
     "apc": {
       "status": "unknown",
       "amount": "Belum terverifikasi",
@@ -644,7 +1243,14 @@
     "eissn": "2615-2738",
     "scope": "Teknologi informasi.",
     "rank": 4,
-    "frequency": { "count": 2, "months": ["Juni", "Desember"], "verified": true },
+    "frequency": {
+      "count": 2,
+      "months": [
+        "Juni",
+        "Desember"
+      ],
+      "verified": true
+    },
     "apc": {
       "status": "unknown",
       "amount": "Submission gratis",
@@ -663,7 +1269,11 @@
     "eissn": "2686-3154",
     "scope": "Sistem informasi dan teknologi.",
     "rank": 4,
-    "frequency": { "count": 4, "months": [], "verified": true },
+    "frequency": {
+      "count": 4,
+      "months": [],
+      "verified": true
+    },
     "apc": {
       "status": "paid",
       "amount": "IDR 750.000 / USD 45",
