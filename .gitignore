@@ -9,3 +9,7 @@ desktop.ini
 
 # Test artifacts
 desktop-check.png
+
+# Local-only development artifacts (tidak disertakan di repo)
+/scrape/
+/scripts/

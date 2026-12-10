@@ -31,16 +31,18 @@ untuk konsumsi ulang.
 ├── index.html
 ├── styles.css
 ├── app.js
-├── data/
-│   ├── journals.json   # sumber data utama
-│   ├── meta.json       # waktu pembaruan (updatedAt) & zona waktu
-│   └── journals.js     # hasil generate dari journals.json + meta.json
-├── scripts/            # scraper, verifikasi, dan build data
-└── scrape/             # cache halaman mentah hasil scraping
+└── data/
+    ├── journals.json   # sumber data utama
+    ├── meta.json       # waktu pembaruan (updatedAt) & zona waktu
+    └── journals.js     # hasil generate dari journals.json + meta.json
 ```
 
+Folder `scripts/` (scraper, verifikasi, build data) dan `scrape/` (cache halaman
+mentah) hanya dipakai saat pengembangan dan **tidak disertakan di repo** —
+keduanya masuk `.gitignore`.
+
 Setelah mengubah `data/journals.json` atau `data/meta.json`, buat ulang
-`data/journals.js`:
+`data/journals.js` secara lokal:
 
 ```bash
 node scripts/build-data.mjs
