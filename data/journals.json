@@ -401,6 +401,37 @@
     }
   },
   {
+    "id": "ijaseit",
+    "name": "International Journal on Advanced Science, Engineering and Information Technology (IJASEIT)",
+    "publisher": "INSIGHT - Indonesian Society for Knowledge and Human Development",
+    "pissn": "2088-5334",
+    "eissn": "2460-6952",
+    "scope": "Sains, teknik, dan teknologi informasi: rekayasa perangkat lunak, sistem cerdas, jaringan, elektronika, energi, dan aplikasi teknologi lintas disiplin.",
+    "rank": 1,
+    "frequency": {
+      "count": 6,
+      "months": [
+        "Februari",
+        "April",
+        "Juni",
+        "Agustus",
+        "Oktober",
+        "Desember"
+      ],
+      "verified": true
+    },
+    "apc": {
+      "status": "paid",
+      "amount": "EUR 555",
+      "note": "Penulis tunggal EUR 1.110. Halaman lebih dari 10 dikenai biaya tambahan (situs menyebut EUR 50–100 per halaman). APC berlaku untuk naskah yang masuk sejak 1 Januari 2025.",
+      "verified": true
+    },
+    "links": {
+      "official": "https://ijaseit.insightsociety.org/index.php/ijaseit",
+      "sinta": "https://sinta.kemdiktisaintek.go.id/journals/profile/696"
+    }
+  },
+  {
     "id": "resti",
     "name": "Jurnal RESTI (Rekayasa Sistem dan Teknologi Informasi)",
     "publisher": "Ikatan Ahli Informatika Indonesia (IAII)",
@@ -1053,6 +1084,173 @@
     "links": {
       "official": "https://ejournal.1001tutorial.com/index.php/jentik",
       "sinta": "https://sinta.kemdiktisaintek.go.id/journals/profile/15461"
+    }
+  },
+  {
+    "id": "janapati",
+    "name": "Jurnal Nasional Pendidikan Teknik Informatika (JANAPATI)",
+    "publisher": "Jurusan Teknik Informatika, Fakultas Teknik dan Kejuruan, Universitas Pendidikan Ganesha",
+    "pissn": "2089-8673",
+    "eissn": "2548-4265",
+    "scope": "Pendidikan teknik informatika dan ilmu komputer: AI/machine learning, big data, jaringan dan IoT, mobile, rekayasa perangkat lunak, serta pembelajaran berbasis teknologi.",
+    "rank": 2,
+    "frequency": {
+      "count": 3,
+      "months": [
+        "Maret",
+        "Juli",
+        "Desember"
+      ],
+      "verified": true
+    },
+    "apc": {
+      "status": "paid",
+      "amount": "IDR 2.000.000 / USD 150",
+      "note": "Waiver dapat diajukan jika penulis tidak mampu membayar.",
+      "verified": true
+    },
+    "links": {
+      "official": "https://ejournal.undiksha.ac.id/index.php/janapati",
+      "sinta": "https://sinta.kemdiktisaintek.go.id/journals/profile/121",
+      "doaj": "https://doaj.org/toc/2548-4265"
+    }
+  },
+  {
+    "id": "intensif",
+    "name": "INTENSIF: Jurnal Ilmiah Penelitian dan Penerapan Teknologi Sistem Informasi",
+    "publisher": "Program Studi Sistem Informasi, Fakultas Teknik dan Ilmu Komputer, Universitas Nusantara PGRI Kediri",
+    "pissn": "2580-409X",
+    "eissn": "2549-6824",
+    "scope": "Sistem informasi dan ilmu komputer: tata kelola TI, e-government/e-learning/e-commerce, ERP, smart systems, keamanan informasi, jaringan, rekayasa perangkat lunak, dan HCI.",
+    "rank": 2,
+    "frequency": {
+      "count": 2,
+      "months": [
+        "Februari",
+        "Agustus"
+      ],
+      "verified": true
+    },
+    "apc": {
+      "status": "paid",
+      "amount": "IDR 3.000.000",
+      "note": "Gratis untuk penulis pertama dari luar negeri. DOAJ masih mencantumkan IDR 1.000.000; angka resmi terbaru di situs jurnal adalah IDR 3.000.000.",
+      "verified": true
+    },
+    "links": {
+      "official": "https://ojs.unpkediri.ac.id/index.php/intensif",
+      "sinta": "https://sinta.kemdiktisaintek.go.id/journals/profile/3934",
+      "doaj": "https://doaj.org/toc/2549-6824"
+    }
+  },
+  {
+    "id": "inform",
+    "name": "INFORM: Jurnal Ilmiah Bidang Teknologi Informasi dan Komunikasi",
+    "publisher": "Informatics Department, Universitas Dr. Soetomo",
+    "pissn": "2502-3470",
+    "eissn": "2581-0367",
+    "scope": "Teknologi informasi dan komunikasi: rekayasa perangkat lunak, jaringan, pengolahan data, sistem cerdas, dan aplikasi TIK.",
+    "rank": 2,
+    "frequency": {
+      "count": 2,
+      "months": [
+        "Januari",
+        "Juli"
+      ],
+      "verified": true
+    },
+    "apc": {
+      "status": "paid",
+      "amount": "IDR 2.625.000",
+      "note": "Berlaku mulai Vol. 11 No. 2 (Juli 2026); gratis untuk penulis pertama dari luar negeri. DOAJ masih menandai jurnal ini tanpa APC.",
+      "verified": true
+    },
+    "links": {
+      "official": "https://ejournal.unitomo.ac.id/index.php/inform",
+      "sinta": "https://sinta.kemdiktisaintek.go.id/journals/profile/6632",
+      "doaj": "https://doaj.org/toc/2581-0367"
+    }
+  },
+  {
+    "id": "jasiek",
+    "name": "JASIEK (Jurnal Aplikasi Sains, Informasi, Elektronika dan Komputer)",
+    "publisher": "Fakultas Teknik, Universitas Merdeka Malang",
+    "pissn": "2656-5722",
+    "eissn": "2685-497X",
+    "scope": "Teknik elektro, komputer, dan aplikasi sains: elektronika, sistem kendali, jaringan, komputasi, dan teknologi terapan.",
+    "rank": 2,
+    "frequency": {
+      "count": 2,
+      "months": [
+        "Juni",
+        "Desember"
+      ],
+      "verified": true
+    },
+    "apc": {
+      "status": "unknown",
+      "amount": "",
+      "note": "Tidak ditemukan informasi biaya publikasi di laman resmi jurnal.",
+      "verified": false
+    },
+    "links": {
+      "official": "https://jurnal.unmer.ac.id/index.php/jasiek",
+      "sinta": "https://sinta.kemdiktisaintek.go.id/journals/profile/10956"
+    }
+  },
+  {
+    "id": "upgrade",
+    "name": "UPGRADE: Jurnal Pendidikan Teknologi Informasi",
+    "publisher": "Universitas Bumigora",
+    "pissn": "",
+    "eissn": "3021-7067",
+    "scope": "Pendidikan teknologi informasi: teknologi pendidikan, AI, jaringan dan keamanan komputer, multimedia, sistem pendukung keputusan, serta data warehouse dan data mining.",
+    "rank": 2,
+    "frequency": {
+      "count": 2,
+      "months": [
+        "Februari",
+        "Agustus"
+      ],
+      "verified": true
+    },
+    "apc": {
+      "status": "free",
+      "amount": "",
+      "note": "Tidak membebankan biaya pemrosesan artikel kepada penulis.",
+      "verified": true
+    },
+    "links": {
+      "official": "https://journal.universitasbumigora.ac.id/index.php/upgrade",
+      "sinta": "https://sinta.kemdiktisaintek.go.id/journals/profile/15407"
+    }
+  },
+  {
+    "id": "decode",
+    "name": "DECODE: Jurnal Pendidikan Teknologi Informasi",
+    "publisher": "Program Studi Pendidikan Teknologi Informasi, Universitas Muhammadiyah Kendari",
+    "pissn": "2775-2984",
+    "eissn": "2775-1813",
+    "scope": "Pendidikan teknologi informasi dan ilmu komputer: rekayasa perangkat lunak, data mining, AI, jaringan, robotika, keamanan informasi, mobile/online learning, dan multimedia pembelajaran.",
+    "rank": 2,
+    "frequency": {
+      "count": 3,
+      "months": [
+        "Maret",
+        "Juli",
+        "November"
+      ],
+      "verified": true
+    },
+    "apc": {
+      "status": "unknown",
+      "amount": "",
+      "note": "Tidak ditemukan informasi biaya publikasi di laman resmi jurnal.",
+      "verified": false
+    },
+    "links": {
+      "official": "https://journal.umkendari.ac.id/index.php/decode",
+      "sinta": "https://sinta.kemdiktisaintek.go.id/journals/profile/9619"
     }
   },
   {
