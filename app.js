@@ -47,10 +47,14 @@
 
   function scopusTag(j) {
     var s = j.scopus || {};
+    var title = s.note ? ' title="' + esc(s.note) + '"' : "";
     if (s.status === "yes") {
-      return '<span class="tag tag-scopus"' + (s.note ? ' title="' + esc(s.note) + '"' : "") + ">Scopus</span>";
+      return '<span class="tag tag-scopus"' + title + ">Scopus" + (s.quartile ? " " + esc(s.quartile) : "") + "</span>";
     }
-    return '<span class="tag tag-unknown"' + (s.note ? ' title="' + esc(s.note) + '"' : "") + ">Scopus belum terverifikasi</span>";
+    if (s.status === "discontinued") {
+      return '<span class="tag tag-scopus-old"' + title + ">Scopus (discontinued)</span>";
+    }
+    return '<span class="tag tag-unknown"' + title + ">Scopus belum terverifikasi</span>";
   }
 
   function apcTag(j) {
@@ -89,6 +93,9 @@
     }
     if (l.doaj) {
       out.push('<a href="' + esc(l.doaj) + '" target="_blank" rel="noopener noreferrer">DOAJ ' + extIcon() + "</a>");
+    }
+    if (j.scopus && j.scopus.source) {
+      out.push('<a href="' + esc(j.scopus.source) + '" target="_blank" rel="noopener noreferrer">Bukti Scopus/SCImago ' + extIcon() + "</a>");
     }
     return out.join("") || '<span class="none">—</span>';
   }

@@ -287,6 +287,7 @@ td.col-no {
 .tag-free { color: #166534; background: #dcfce7; }
 .tag-paid { color: #92400e; background: #fef3c7; }
 .tag-scopus { color: #075985; background: #e0f2fe; }
+.tag-scopus-old { color: #7c2d12; background: #ffedd5; }
 .tag-unknown { color: var(--muted); background: #f1ede8; }
 
 /* ISSN */

@@ -28,7 +28,9 @@ window.JOURNALS = [
     },
     "scopus": {
       "status": "unknown",
-      "note": "Status Scopus belum diverifikasi dalam direktori ini."
+      "quartile": "",
+      "source": "",
+      "note": "Belum ditemukan bukti terverifikasi dari SCImago/Scopus untuk entri ini."
     }
   },
   {
@@ -63,7 +65,9 @@ window.JOURNALS = [
     },
     "scopus": {
       "status": "yes",
-      "note": "Teridentifikasi dalam sumber indeks Scopus/penerbit; status dapat berubah."
+      "quartile": "Q3",
+      "source": "https://www.scimagojr.com/journalsearch.php?q=21100826382&tip=sid&clean=0",
+      "note": "SCImago Journal & Country Rank: SJR 2025, best quartile Q3; data berbasis Scopus."
     }
   },
   {
@@ -95,7 +99,9 @@ window.JOURNALS = [
     },
     "scopus": {
       "status": "unknown",
-      "note": "Status Scopus belum diverifikasi dalam direktori ini."
+      "quartile": "",
+      "source": "",
+      "note": "Belum ditemukan bukti terverifikasi dari SCImago/Scopus untuk entri ini."
     }
   },
   {
@@ -126,7 +132,9 @@ window.JOURNALS = [
     },
     "scopus": {
       "status": "unknown",
-      "note": "Status Scopus belum diverifikasi dalam direktori ini."
+      "quartile": "",
+      "source": "",
+      "note": "Belum ditemukan bukti terverifikasi dari SCImago/Scopus untuk entri ini."
     }
   },
   {
@@ -158,7 +166,9 @@ window.JOURNALS = [
     },
     "scopus": {
       "status": "unknown",
-      "note": "Status Scopus belum diverifikasi dalam direktori ini."
+      "quartile": "",
+      "source": "",
+      "note": "Belum ditemukan bukti terverifikasi dari SCImago/Scopus untuk entri ini."
     }
   },
   {
@@ -190,7 +200,9 @@ window.JOURNALS = [
     },
     "scopus": {
       "status": "unknown",
-      "note": "Status Scopus belum diverifikasi dalam direktori ini."
+      "quartile": "",
+      "source": "",
+      "note": "Belum ditemukan bukti terverifikasi dari SCImago/Scopus untuk entri ini."
     }
   },
   {
@@ -225,7 +237,9 @@ window.JOURNALS = [
     },
     "scopus": {
       "status": "yes",
-      "note": "Teridentifikasi dalam sumber indeks Scopus/penerbit; status dapat berubah."
+      "quartile": "Q3",
+      "source": "https://www.scimagojr.com/journalsearch.php?q=21100901206&tip=sid&clean=0",
+      "note": "SCImago Journal & Country Rank: SJR 2025, best quartile Q3; data berbasis Scopus."
     }
   },
   {
@@ -259,7 +273,9 @@ window.JOURNALS = [
     },
     "scopus": {
       "status": "unknown",
-      "note": "Status Scopus belum diverifikasi dalam direktori ini."
+      "quartile": "",
+      "source": "",
+      "note": "Belum ditemukan bukti terverifikasi dari SCImago/Scopus untuk entri ini."
     }
   },
   {
@@ -299,8 +315,10 @@ window.JOURNALS = [
       "sinta": "https://sinta.kemdiktisaintek.go.id/journals/profile/697"
     },
     "scopus": {
-      "status": "yes",
-      "note": "Teridentifikasi dalam sumber indeks Scopus/penerbit; status dapat berubah."
+      "status": "discontinued",
+      "quartile": "",
+      "source": "https://www.scimagojr.com/journalsearch.php?q=21100799500&tip=sid&clean=0",
+      "note": "SCImago menyatakan discontinued in Scopus sejak 2025; jangan dianggap sebagai indeksasi Scopus aktif."
     }
   },
   {
@@ -332,8 +350,10 @@ window.JOURNALS = [
       "sinta": "https://sinta.kemdiktisaintek.go.id/journals/profile/1095"
     },
     "scopus": {
-      "status": "unknown",
-      "note": "Status Scopus belum diverifikasi dalam direktori ini."
+      "status": "yes",
+      "quartile": "Q3",
+      "source": "https://www.scimagojr.com/journalsearch.php?q=21100826383&tip=sid&clean=0",
+      "note": "SCImago Journal & Country Rank: SJR 2025, best quartile Q3; data berbasis Scopus."
     }
   },
   {
@@ -365,7 +385,9 @@ window.JOURNALS = [
     },
     "scopus": {
       "status": "unknown",
-      "note": "Status Scopus belum diverifikasi dalam direktori ini."
+      "quartile": "",
+      "source": "",
+      "note": "Belum ditemukan bukti terverifikasi dari SCImago/Scopus untuk entri ini."
     }
   },
   {
@@ -396,7 +418,9 @@ window.JOURNALS = [
     },
     "scopus": {
       "status": "unknown",
-      "note": "Status Scopus belum diverifikasi dalam direktori ini."
+      "quartile": "",
+      "source": "",
+      "note": "Belum ditemukan bukti terverifikasi dari SCImago/Scopus untuk entri ini."
     }
   },
   {
@@ -428,7 +452,9 @@ window.JOURNALS = [
     },
     "scopus": {
       "status": "unknown",
-      "note": "Status Scopus belum diverifikasi dalam direktori ini."
+      "quartile": "",
+      "source": "",
+      "note": "Belum ditemukan bukti terverifikasi dari SCImago/Scopus untuk entri ini."
     }
   },
   {
@@ -462,7 +488,9 @@ window.JOURNALS = [
     },
     "scopus": {
       "status": "yes",
-      "note": "Teridentifikasi dalam sumber indeks Scopus/penerbit; status dapat berubah."
+      "quartile": "Q3",
+      "source": "https://www.scimagojr.com/journalsearch.php?q=21100890645&tip=sid&clean=0",
+      "note": "SCImago Journal & Country Rank: SJR 2025, best quartile Q3; data berbasis Scopus."
     }
   },
   {
@@ -496,8 +524,10 @@ window.JOURNALS = [
       "sinta": "https://sinta.kemdiktisaintek.go.id/journals/profile/693"
     },
     "scopus": {
-      "status": "yes",
-      "note": "Teridentifikasi dalam sumber indeks Scopus/penerbit; status dapat berubah."
+      "status": "discontinued",
+      "quartile": "Q2",
+      "source": "https://www.scimagojr.com/journalsearch.php?q=21100373959&tip=sid&clean=0",
+      "note": "SCImago menyatakan discontinued in Scopus; jangan dianggap sebagai indeksasi Scopus aktif."
     }
   },
   {
@@ -530,7 +560,9 @@ window.JOURNALS = [
     },
     "scopus": {
       "status": "yes",
-      "note": "Teridentifikasi dalam sumber indeks Scopus/penerbit; status dapat berubah."
+      "quartile": "Q3",
+      "source": "https://www.scimagojr.com/journalsearch.php?q=21100258382&tip=sid&clean=0",
+      "note": "SCImago Journal & Country Rank: SJR 2025, best quartile Q3; data berbasis Scopus."
     }
   },
   {
@@ -562,7 +594,9 @@ window.JOURNALS = [
     },
     "scopus": {
       "status": "yes",
-      "note": "Teridentifikasi dalam sumber indeks Scopus/penerbit; status dapat berubah."
+      "quartile": "Q4",
+      "source": "https://www.scimagojr.com/journalsearch.php?q=21101061447&tip=sid&clean=0",
+      "note": "SCImago Journal & Country Rank: SJR 2025, best quartile Q4; data berbasis Scopus."
     }
   },
   {
@@ -597,7 +631,9 @@ window.JOURNALS = [
     },
     "scopus": {
       "status": "yes",
-      "note": "Teridentifikasi dalam sumber indeks Scopus/penerbit; status dapat berubah."
+      "quartile": "Q3",
+      "source": "https://www.scimagojr.com/journalsearch.php?q=21100463068&tip=sid&clean=0",
+      "note": "SCImago Journal & Country Rank: SJR 2025, best quartile Q3; data berbasis Scopus."
     }
   },
   {
@@ -628,7 +664,9 @@ window.JOURNALS = [
     },
     "scopus": {
       "status": "unknown",
-      "note": "Status Scopus belum diverifikasi dalam direktori ini."
+      "quartile": "",
+      "source": "",
+      "note": "Belum ditemukan bukti terverifikasi dari SCImago/Scopus untuk entri ini."
     }
   },
   {
@@ -661,7 +699,9 @@ window.JOURNALS = [
     },
     "scopus": {
       "status": "unknown",
-      "note": "Status Scopus belum diverifikasi dalam direktori ini."
+      "quartile": "",
+      "source": "",
+      "note": "Belum ditemukan bukti terverifikasi dari SCImago/Scopus untuk entri ini."
     }
   },
   {
@@ -693,7 +733,9 @@ window.JOURNALS = [
     },
     "scopus": {
       "status": "unknown",
-      "note": "Status Scopus belum diverifikasi dalam direktori ini."
+      "quartile": "",
+      "source": "",
+      "note": "Belum ditemukan bukti terverifikasi dari SCImago/Scopus untuk entri ini."
     }
   },
   {
@@ -726,7 +768,9 @@ window.JOURNALS = [
     },
     "scopus": {
       "status": "unknown",
-      "note": "Status Scopus belum diverifikasi dalam direktori ini."
+      "quartile": "",
+      "source": "",
+      "note": "Belum ditemukan bukti terverifikasi dari SCImago/Scopus untuk entri ini."
     }
   },
   {
@@ -759,7 +803,9 @@ window.JOURNALS = [
     },
     "scopus": {
       "status": "unknown",
-      "note": "Status Scopus belum diverifikasi dalam direktori ini."
+      "quartile": "",
+      "source": "",
+      "note": "Belum ditemukan bukti terverifikasi dari SCImago/Scopus untuk entri ini."
     }
   },
   {
@@ -789,8 +835,10 @@ window.JOURNALS = [
       "sinta": "https://sinta.kemdiktisaintek.go.id/journals/profile/1306"
     },
     "scopus": {
-      "status": "unknown",
-      "note": "Status Scopus belum diverifikasi dalam direktori ini."
+      "status": "yes",
+      "quartile": "Q3",
+      "source": "https://www.scimagojr.com/journalsearch.php?q=21101283808&tip=sid&clean=0",
+      "note": "SCImago Journal & Country Rank: SJR 2025, best quartile Q3; data berbasis Scopus."
     }
   },
   {
@@ -818,8 +866,10 @@ window.JOURNALS = [
       "doaj": "https://doaj.org/toc/2338-5499"
     },
     "scopus": {
-      "status": "unknown",
-      "note": "Status Scopus belum diverifikasi dalam direktori ini."
+      "status": "yes",
+      "quartile": "Q4",
+      "source": "https://www.scimagojr.com/journalsearch.php?q=21100268428&tip=sid&clean=0",
+      "note": "SCImago Journal & Country Rank: SJR 2025, Q4; coverage tercatat 2013�2025."
     }
   },
   {
@@ -851,8 +901,10 @@ window.JOURNALS = [
       "doaj": "https://doaj.org/toc/2443-2555"
     },
     "scopus": {
-      "status": "unknown",
-      "note": "Status Scopus belum diverifikasi dalam direktori ini."
+      "status": "yes",
+      "quartile": "Q2",
+      "source": "https://www.scimagojr.com/journalsearch.php?q=21101152758&tip=sid&clean=0",
+      "note": "SCImago Journal & Country Rank: SJR 2025, best quartile Q2; data berbasis Scopus."
     }
   },
   {
@@ -887,7 +939,9 @@ window.JOURNALS = [
     },
     "scopus": {
       "status": "yes",
-      "note": "Teridentifikasi dalam sumber indeks Scopus/penerbit; status dapat berubah."
+      "quartile": "Q2",
+      "source": "https://www.scimagojr.com/journalsearch.php?q=21101058819&tip=sid&clean=0",
+      "note": "SCImago Journal & Country Rank: SJR 2025, best quartile Q2; data berbasis Scopus."
     }
   },
   {
@@ -919,7 +973,9 @@ window.JOURNALS = [
     },
     "scopus": {
       "status": "unknown",
-      "note": "Status Scopus belum diverifikasi dalam direktori ini."
+      "quartile": "",
+      "source": "",
+      "note": "Belum ditemukan bukti terverifikasi dari SCImago/Scopus untuk entri ini."
     }
   },
   {
@@ -951,7 +1007,9 @@ window.JOURNALS = [
     },
     "scopus": {
       "status": "unknown",
-      "note": "Status Scopus belum diverifikasi dalam direktori ini."
+      "quartile": "",
+      "source": "",
+      "note": "Belum ditemukan bukti terverifikasi dari SCImago/Scopus untuk entri ini."
     }
   },
   {
@@ -982,7 +1040,9 @@ window.JOURNALS = [
     },
     "scopus": {
       "status": "unknown",
-      "note": "Status Scopus belum diverifikasi dalam direktori ini."
+      "quartile": "",
+      "source": "",
+      "note": "Belum ditemukan bukti terverifikasi dari SCImago/Scopus untuk entri ini."
     }
   },
   {
@@ -1014,7 +1074,9 @@ window.JOURNALS = [
     },
     "scopus": {
       "status": "unknown",
-      "note": "Status Scopus belum diverifikasi dalam direktori ini."
+      "quartile": "",
+      "source": "",
+      "note": "Belum ditemukan bukti terverifikasi dari SCImago/Scopus untuk entri ini."
     }
   },
   {
@@ -1045,7 +1107,9 @@ window.JOURNALS = [
     },
     "scopus": {
       "status": "unknown",
-      "note": "Status Scopus belum diverifikasi dalam direktori ini."
+      "quartile": "",
+      "source": "",
+      "note": "Belum ditemukan bukti terverifikasi dari SCImago/Scopus untuk entri ini."
     }
   },
   {
@@ -1076,7 +1140,9 @@ window.JOURNALS = [
     },
     "scopus": {
       "status": "unknown",
-      "note": "Status Scopus belum diverifikasi dalam direktori ini."
+      "quartile": "",
+      "source": "",
+      "note": "Belum ditemukan bukti terverifikasi dari SCImago/Scopus untuk entri ini."
     }
   },
   {
@@ -1108,7 +1174,9 @@ window.JOURNALS = [
     },
     "scopus": {
       "status": "unknown",
-      "note": "Status Scopus belum diverifikasi dalam direktori ini."
+      "quartile": "",
+      "source": "",
+      "note": "Belum ditemukan bukti terverifikasi dari SCImago/Scopus untuk entri ini."
     }
   },
   {
@@ -1140,7 +1208,9 @@ window.JOURNALS = [
     },
     "scopus": {
       "status": "unknown",
-      "note": "Status Scopus belum diverifikasi dalam direktori ini."
+      "quartile": "",
+      "source": "",
+      "note": "Belum ditemukan bukti terverifikasi dari SCImago/Scopus untuk entri ini."
     }
   },
   {
@@ -1173,7 +1243,9 @@ window.JOURNALS = [
     },
     "scopus": {
       "status": "unknown",
-      "note": "Status Scopus belum diverifikasi dalam direktori ini."
+      "quartile": "",
+      "source": "",
+      "note": "Belum ditemukan bukti terverifikasi dari SCImago/Scopus untuk entri ini."
     }
   },
   {
@@ -1204,7 +1276,9 @@ window.JOURNALS = [
     },
     "scopus": {
       "status": "unknown",
-      "note": "Status Scopus belum diverifikasi dalam direktori ini."
+      "quartile": "",
+      "source": "",
+      "note": "Belum ditemukan bukti terverifikasi dari SCImago/Scopus untuk entri ini."
     }
   },
   {
@@ -1236,7 +1310,9 @@ window.JOURNALS = [
     },
     "scopus": {
       "status": "unknown",
-      "note": "Status Scopus belum diverifikasi dalam direktori ini."
+      "quartile": "",
+      "source": "",
+      "note": "Belum ditemukan bukti terverifikasi dari SCImago/Scopus untuk entri ini."
     }
   },
   {
@@ -1267,7 +1343,9 @@ window.JOURNALS = [
     },
     "scopus": {
       "status": "unknown",
-      "note": "Status Scopus belum diverifikasi dalam direktori ini."
+      "quartile": "",
+      "source": "",
+      "note": "Belum ditemukan bukti terverifikasi dari SCImago/Scopus untuk entri ini."
     }
   },
   {
@@ -1300,7 +1378,9 @@ window.JOURNALS = [
     },
     "scopus": {
       "status": "unknown",
-      "note": "Status Scopus belum diverifikasi dalam direktori ini."
+      "quartile": "",
+      "source": "",
+      "note": "Belum ditemukan bukti terverifikasi dari SCImago/Scopus untuk entri ini."
     }
   },
   {
@@ -1333,7 +1413,9 @@ window.JOURNALS = [
     },
     "scopus": {
       "status": "unknown",
-      "note": "Status Scopus belum diverifikasi dalam direktori ini."
+      "quartile": "",
+      "source": "",
+      "note": "Belum ditemukan bukti terverifikasi dari SCImago/Scopus untuk entri ini."
     }
   },
   {
@@ -1368,8 +1450,10 @@ window.JOURNALS = [
       "sinta": "https://sinta.kemdiktisaintek.go.id/journals/profile/3999"
     },
     "scopus": {
-      "status": "unknown",
-      "note": "Status Scopus belum diverifikasi dalam direktori ini."
+      "status": "yes",
+      "quartile": "Q3",
+      "source": "https://www.scimagojr.com/journalsearch.php?q=21101288925&tip=sid&clean=0",
+      "note": "SCImago Journal & Country Rank: SJR 2025, best quartile Q3; data berbasis Scopus."
     }
   },
   {
@@ -1400,7 +1484,9 @@ window.JOURNALS = [
     },
     "scopus": {
       "status": "unknown",
-      "note": "Status Scopus belum diverifikasi dalam direktori ini."
+      "quartile": "",
+      "source": "",
+      "note": "Belum ditemukan bukti terverifikasi dari SCImago/Scopus untuk entri ini."
     }
   },
   {
@@ -1435,7 +1521,9 @@ window.JOURNALS = [
     },
     "scopus": {
       "status": "unknown",
-      "note": "Status Scopus belum diverifikasi dalam direktori ini."
+      "quartile": "",
+      "source": "",
+      "note": "Belum ditemukan bukti terverifikasi dari SCImago/Scopus untuk entri ini."
     }
   },
   {
@@ -1466,7 +1554,9 @@ window.JOURNALS = [
     },
     "scopus": {
       "status": "unknown",
-      "note": "Status Scopus belum diverifikasi dalam direktori ini."
+      "quartile": "",
+      "source": "",
+      "note": "Belum ditemukan bukti terverifikasi dari SCImago/Scopus untuk entri ini."
     }
   },
   {
@@ -1497,7 +1587,9 @@ window.JOURNALS = [
     },
     "scopus": {
       "status": "unknown",
-      "note": "Status Scopus belum diverifikasi dalam direktori ini."
+      "quartile": "",
+      "source": "",
+      "note": "Belum ditemukan bukti terverifikasi dari SCImago/Scopus untuk entri ini."
     }
   },
   {
@@ -1533,7 +1625,9 @@ window.JOURNALS = [
     },
     "scopus": {
       "status": "unknown",
-      "note": "Status Scopus belum diverifikasi dalam direktori ini."
+      "quartile": "",
+      "source": "",
+      "note": "Belum ditemukan bukti terverifikasi dari SCImago/Scopus untuk entri ini."
     }
   },
   {
@@ -1566,7 +1660,9 @@ window.JOURNALS = [
     },
     "scopus": {
       "status": "unknown",
-      "note": "Status Scopus belum diverifikasi dalam direktori ini."
+      "quartile": "",
+      "source": "",
+      "note": "Belum ditemukan bukti terverifikasi dari SCImago/Scopus untuk entri ini."
     }
   },
   {
@@ -1597,7 +1693,9 @@ window.JOURNALS = [
     },
     "scopus": {
       "status": "unknown",
-      "note": "Status Scopus belum diverifikasi dalam direktori ini."
+      "quartile": "",
+      "source": "",
+      "note": "Belum ditemukan bukti terverifikasi dari SCImago/Scopus untuk entri ini."
     }
   },
   {
@@ -1628,7 +1726,9 @@ window.JOURNALS = [
     },
     "scopus": {
       "status": "unknown",
-      "note": "Status Scopus belum diverifikasi dalam direktori ini."
+      "quartile": "",
+      "source": "",
+      "note": "Belum ditemukan bukti terverifikasi dari SCImago/Scopus untuk entri ini."
     }
   },
   {
@@ -1660,7 +1760,9 @@ window.JOURNALS = [
     },
     "scopus": {
       "status": "unknown",
-      "note": "Status Scopus belum diverifikasi dalam direktori ini."
+      "quartile": "",
+      "source": "",
+      "note": "Belum ditemukan bukti terverifikasi dari SCImago/Scopus untuk entri ini."
     }
   },
   {
@@ -1692,7 +1794,9 @@ window.JOURNALS = [
     },
     "scopus": {
       "status": "unknown",
-      "note": "Status Scopus belum diverifikasi dalam direktori ini."
+      "quartile": "",
+      "source": "",
+      "note": "Belum ditemukan bukti terverifikasi dari SCImago/Scopus untuk entri ini."
     }
   },
   {
@@ -1725,7 +1829,9 @@ window.JOURNALS = [
     },
     "scopus": {
       "status": "unknown",
-      "note": "Status Scopus belum diverifikasi dalam direktori ini."
+      "quartile": "",
+      "source": "",
+      "note": "Belum ditemukan bukti terverifikasi dari SCImago/Scopus untuk entri ini."
     }
   },
   {
@@ -1758,7 +1864,9 @@ window.JOURNALS = [
     "issueNote": "Terakhir terbit: Agustus 2025",
     "scopus": {
       "status": "unknown",
-      "note": "Status Scopus belum diverifikasi dalam direktori ini."
+      "quartile": "",
+      "source": "",
+      "note": "Belum ditemukan bukti terverifikasi dari SCImago/Scopus untuk entri ini."
     }
   },
   {
@@ -1790,7 +1898,9 @@ window.JOURNALS = [
     },
     "scopus": {
       "status": "unknown",
-      "note": "Status Scopus belum diverifikasi dalam direktori ini."
+      "quartile": "",
+      "source": "",
+      "note": "Belum ditemukan bukti terverifikasi dari SCImago/Scopus untuk entri ini."
     }
   },
   {
@@ -1820,8 +1930,10 @@ window.JOURNALS = [
       "sinta": "https://sinta.kemdiktisaintek.go.id/journals/profile/1911"
     },
     "scopus": {
-      "status": "unknown",
-      "note": "Status Scopus belum diverifikasi dalam direktori ini."
+      "status": "yes",
+      "quartile": "Q3",
+      "source": "https://www.scimagojr.com/journalsearch.php?q=21101037310&tip=sid&clean=0",
+      "note": "SCImago Journal & Country Rank: SJR 2025, best quartile Q3; data berbasis Scopus."
     }
   },
   {
@@ -1862,7 +1974,9 @@ window.JOURNALS = [
     },
     "scopus": {
       "status": "unknown",
-      "note": "Status Scopus belum diverifikasi dalam direktori ini."
+      "quartile": "",
+      "source": "",
+      "note": "Belum ditemukan bukti terverifikasi dari SCImago/Scopus untuk entri ini."
     }
   },
   {
@@ -1896,8 +2010,10 @@ window.JOURNALS = [
       "sinta": "https://sinta.kemdiktisaintek.go.id/journals/profile/664"
     },
     "scopus": {
-      "status": "yes",
-      "note": "Teridentifikasi dalam sumber indeks Scopus/penerbit; status dapat berubah."
+      "status": "discontinued",
+      "quartile": "",
+      "source": "https://www.scimagojr.com/journalsearch.php?q=21100256101&tip=sid&clean=0",
+      "note": "SCImago menandai jurnal ini discontinued; jangan dianggap sebagai indeksasi Scopus aktif."
     }
   },
   {
@@ -1928,13 +2044,15 @@ window.JOURNALS = [
     },
     "scopus": {
       "status": "unknown",
-      "note": "Status Scopus belum diverifikasi dalam direktori ini."
+      "quartile": "",
+      "source": "",
+      "note": "Belum ditemukan bukti terverifikasi dari SCImago/Scopus untuk entri ini."
     }
   }
 ];
 
 window.JOURNALS_META = {
-  "updatedAt": "2026-12-12T16:18:37+07:00",
+  "updatedAt": "2026-12-12T16:35:00+07:00",
   "timezone": "Asia/Jakarta",
   "timezoneLabel": "WIB"
 };
