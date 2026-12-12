@@ -45,6 +45,14 @@
     return '<span class="tag tag-unknown">' + esc(j.issueNote) + "</span>";
   }
 
+  function scopusTag(j) {
+    var s = j.scopus || {};
+    if (s.status === "yes") {
+      return '<span class="tag tag-scopus"' + (s.note ? ' title="' + esc(s.note) + '"' : "") + ">Scopus</span>";
+    }
+    return '<span class="tag tag-unknown"' + (s.note ? ' title="' + esc(s.note) + '"' : "") + ">Scopus belum terverifikasi</span>";
+  }
+
   function apcTag(j) {
     var a = j.apc || {};
     var title = a.note ? ' title="' + esc(a.note) + '"' : "";
@@ -92,7 +100,7 @@
         '<td class="cell-name">' +
           '<span class="journal-name">' + esc(j.name) + "</span>" +
           '<span class="publisher">' + esc(j.publisher) + "</span>" +
-          '<span class="meta">' + frequencyTag(j) + apcTag(j) + issueNoteTag(j) + "</span>" +
+          '<span class="meta">' + frequencyTag(j) + apcTag(j) + scopusTag(j) + issueNoteTag(j) + "</span>" +
         "</td>" +
         '<td class="cell-issn" data-label="P-ISSN / E-ISSN"><span class="issn">' + issnCell(j) + "</span></td>" +
         '<td class="cell-scope" data-label="Fokus &amp; Ruang Lingkup"><span class="scope">' + esc(j.scope) + "</span></td>" +

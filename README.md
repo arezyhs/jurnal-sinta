@@ -16,12 +16,13 @@ Setiap entri menampilkan:
 - P-ISSN dan E-ISSN;
 - fokus dan ruang lingkup;
 - peringkat akreditasi SINTA;
+- status indeksasi Scopus jika telah terverifikasi;
 - frekuensi dan bulan terbit;
 - informasi biaya publikasi/APC jika tersedia; dan
 - tautan resmi jurnal serta profil SINTA.
 
 Saat ini terdapat **59 jurnal** SINTA 1–4, dengan urutan alfabetis berdasarkan
-nama jurnal. Data terakhir diperbarui pada **12 Desember 2026, 15.29 WIB**.
+nama jurnal. Data terakhir diperbarui pada **12 Desember 2026, 16.18 WIB**.
 
 ## Menjalankan secara lokal
 
@@ -57,9 +58,10 @@ node scripts/build-data.mjs
 
 ## Sumber dan catatan
 
-Data dirangkum dari profil SINTA, situs resmi jurnal, Crossref, DOAJ, dan sumber
-pendukung lain jika diperlukan. Informasi yang belum dapat dipastikan ditampilkan
-sebagai **belum terverifikasi**, bukan berdasarkan perkiraan.
+Data dirangkum dari profil SINTA, situs resmi jurnal, laman penerbit/indeksasi,
+Crossref, DOAJ, dan sumber pendukung lain jika diperlukan. Status Scopus yang
+belum dapat dipastikan ditampilkan sebagai **belum terverifikasi**, bukan sebagai
+“tidak terindeks”.
 
 Peringkat SINTA, jadwal terbit, dan biaya publikasi dapat berubah. Selalu periksa
 situs resmi jurnal sebelum mengirimkan naskah.

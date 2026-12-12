@@ -25,6 +25,10 @@ window.JOURNALS = [
     "links": {
       "official": "https://ojs.unsiq.ac.id/index.php/biner",
       "sinta": "https://sinta.kemdiktisaintek.go.id/journals/profile/15561"
+    },
+    "scopus": {
+      "status": "unknown",
+      "note": "Status Scopus belum diverifikasi dalam direktori ini."
     }
   },
   {
@@ -56,6 +60,10 @@ window.JOURNALS = [
     "links": {
       "official": "https://beei.org/index.php/EEI",
       "sinta": "https://sinta.kemdiktisaintek.go.id/journals/profile/681"
+    },
+    "scopus": {
+      "status": "yes",
+      "note": "Teridentifikasi dalam sumber indeks Scopus/penerbit; status dapat berubah."
     }
   },
   {
@@ -84,6 +92,10 @@ window.JOURNALS = [
       "official": "https://journal.binus.ac.id/index.php/commit",
       "sinta": "https://sinta.kemdiktisaintek.go.id/journals/profile/915",
       "doaj": "https://doaj.org/toc/2460-7010"
+    },
+    "scopus": {
+      "status": "unknown",
+      "note": "Status Scopus belum diverifikasi dalam direktori ini."
     }
   },
   {
@@ -111,6 +123,10 @@ window.JOURNALS = [
     "links": {
       "official": "https://journal.ypmma.org/index.php/cj",
       "sinta": "https://sinta.kemdiktisaintek.go.id/journals/profile/18541"
+    },
+    "scopus": {
+      "status": "unknown",
+      "note": "Status Scopus belum diverifikasi dalam direktori ini."
     }
   },
   {
@@ -139,6 +155,10 @@ window.JOURNALS = [
     "links": {
       "official": "https://journal.umkendari.ac.id/index.php/decode",
       "sinta": "https://sinta.kemdiktisaintek.go.id/journals/profile/9619"
+    },
+    "scopus": {
+      "status": "unknown",
+      "note": "Status Scopus belum diverifikasi dalam direktori ini."
     }
   },
   {
@@ -167,6 +187,10 @@ window.JOURNALS = [
       "official": "https://emitter.pens.ac.id/index.php/emitter",
       "sinta": "https://sinta.kemdiktisaintek.go.id/journals/profile/1071",
       "doaj": "https://doaj.org/toc/2443-1168"
+    },
+    "scopus": {
+      "status": "unknown",
+      "note": "Status Scopus belum diverifikasi dalam direktori ini."
     }
   },
   {
@@ -198,6 +222,10 @@ window.JOURNALS = [
     "links": {
       "official": "https://ijai.iaescore.com/index.php/IJAI",
       "sinta": "https://sinta.kemdiktisaintek.go.id/journals/profile/6731"
+    },
+    "scopus": {
+      "status": "yes",
+      "note": "Teridentifikasi dalam sumber indeks Scopus/penerbit; status dapat berubah."
     }
   },
   {
@@ -228,6 +256,10 @@ window.JOURNALS = [
     "links": {
       "official": "https://jurnal.ugm.ac.id/ijccs",
       "sinta": "https://sinta.kemdiktisaintek.go.id/journals/profile/1075"
+    },
+    "scopus": {
+      "status": "unknown",
+      "note": "Status Scopus belum diverifikasi dalam direktori ini."
     }
   },
   {
@@ -265,6 +297,10 @@ window.JOURNALS = [
     "links": {
       "official": "https://ijeecs.iaescore.com/index.php/IJEECS",
       "sinta": "https://sinta.kemdiktisaintek.go.id/journals/profile/697"
+    },
+    "scopus": {
+      "status": "yes",
+      "note": "Teridentifikasi dalam sumber indeks Scopus/penerbit; status dapat berubah."
     }
   },
   {
@@ -294,6 +330,10 @@ window.JOURNALS = [
     "links": {
       "official": "https://section.iaesonline.com/index.php/IJEEI",
       "sinta": "https://sinta.kemdiktisaintek.go.id/journals/profile/1095"
+    },
+    "scopus": {
+      "status": "unknown",
+      "note": "Status Scopus belum diverifikasi dalam direktori ini."
     }
   },
   {
@@ -322,6 +362,10 @@ window.JOURNALS = [
       "official": "https://ejournal.unitomo.ac.id/index.php/inform",
       "sinta": "https://sinta.kemdiktisaintek.go.id/journals/profile/6632",
       "doaj": "https://doaj.org/toc/2581-0367"
+    },
+    "scopus": {
+      "status": "unknown",
+      "note": "Status Scopus belum diverifikasi dalam direktori ini."
     }
   },
   {
@@ -349,6 +393,10 @@ window.JOURNALS = [
     "links": {
       "official": "https://e-journal.hamzanwadi.ac.id/index.php/infotek",
       "sinta": "https://sinta.kemdiktisaintek.go.id/journals/profile/7721"
+    },
+    "scopus": {
+      "status": "unknown",
+      "note": "Status Scopus belum diverifikasi dalam direktori ini."
     }
   },
   {
@@ -377,6 +425,10 @@ window.JOURNALS = [
       "official": "https://ojs.unpkediri.ac.id/index.php/intensif",
       "sinta": "https://sinta.kemdiktisaintek.go.id/journals/profile/3934",
       "doaj": "https://doaj.org/toc/2549-6824"
+    },
+    "scopus": {
+      "status": "unknown",
+      "note": "Status Scopus belum diverifikasi dalam direktori ini."
     }
   },
   {
@@ -407,6 +459,10 @@ window.JOURNALS = [
       "official": "http://ijain.org/index.php/IJAIN",
       "sinta": "https://sinta.kemdiktisaintek.go.id/journals/profile/1017",
       "doaj": "https://doaj.org/toc/2548-3161"
+    },
+    "scopus": {
+      "status": "yes",
+      "note": "Teridentifikasi dalam sumber indeks Scopus/penerbit; status dapat berubah."
     }
   },
   {
@@ -438,6 +494,10 @@ window.JOURNALS = [
     "links": {
       "official": "https://ijece.iaescore.com/index.php/IJECE",
       "sinta": "https://sinta.kemdiktisaintek.go.id/journals/profile/693"
+    },
+    "scopus": {
+      "status": "yes",
+      "note": "Teridentifikasi dalam sumber indeks Scopus/penerbit; status dapat berubah."
     }
   },
   {
@@ -467,6 +527,10 @@ window.JOURNALS = [
     "links": {
       "official": "https://ijpeds.iaescore.com/index.php/IJPEDS",
       "sinta": "https://sinta.kemdiktisaintek.go.id/journals/profile/690"
+    },
+    "scopus": {
+      "status": "yes",
+      "note": "Teridentifikasi dalam sumber indeks Scopus/penerbit; status dapat berubah."
     }
   },
   {
@@ -495,6 +559,10 @@ window.JOURNALS = [
     "links": {
       "official": "https://ijres.iaescore.com/index.php/IJRES",
       "sinta": "https://sinta.kemdiktisaintek.go.id/journals/profile/8332"
+    },
+    "scopus": {
+      "status": "yes",
+      "note": "Teridentifikasi dalam sumber indeks Scopus/penerbit; status dapat berubah."
     }
   },
   {
@@ -526,6 +594,10 @@ window.JOURNALS = [
     "links": {
       "official": "https://ijaseit.insightsociety.org/index.php/ijaseit",
       "sinta": "https://sinta.kemdiktisaintek.go.id/journals/profile/696"
+    },
+    "scopus": {
+      "status": "yes",
+      "note": "Teridentifikasi dalam sumber indeks Scopus/penerbit; status dapat berubah."
     }
   },
   {
@@ -553,6 +625,10 @@ window.JOURNALS = [
     "links": {
       "official": "https://jurnal.unmer.ac.id/index.php/jasiek",
       "sinta": "https://sinta.kemdiktisaintek.go.id/journals/profile/10956"
+    },
+    "scopus": {
+      "status": "unknown",
+      "note": "Status Scopus belum diverifikasi dalam direktori ini."
     }
   },
   {
@@ -582,6 +658,10 @@ window.JOURNALS = [
     "links": {
       "official": "https://ejournal.1001tutorial.com/index.php/jentik",
       "sinta": "https://sinta.kemdiktisaintek.go.id/journals/profile/15461"
+    },
+    "scopus": {
+      "status": "unknown",
+      "note": "Status Scopus belum diverifikasi dalam direktori ini."
     }
   },
   {
@@ -610,6 +690,10 @@ window.JOURNALS = [
     "links": {
       "official": "https://ejournal.unkhair.ac.id/index.php/jiko",
       "sinta": "https://sinta.kemdiktisaintek.go.id/journals/profile/9861"
+    },
+    "scopus": {
+      "status": "unknown",
+      "note": "Status Scopus belum diverifikasi dalam direktori ini."
     }
   },
   {
@@ -639,6 +723,10 @@ window.JOURNALS = [
       "official": "https://ejournal.uin-suka.ac.id/saintek/JISKA",
       "doaj": "https://doaj.org/toc/2527-5836",
       "sinta": "https://sinta.kemdiktisaintek.go.id/journals/profile/3521"
+    },
+    "scopus": {
+      "status": "unknown",
+      "note": "Status Scopus belum diverifikasi dalam direktori ini."
     }
   },
   {
@@ -668,6 +756,10 @@ window.JOURNALS = [
     "links": {
       "official": "https://ejournal.nusamandiri.ac.id/index.php/jitk",
       "sinta": "https://sinta.kemdiktisaintek.go.id/journals/profile/5133"
+    },
+    "scopus": {
+      "status": "unknown",
+      "note": "Status Scopus belum diverifikasi dalam direktori ini."
     }
   },
   {
@@ -695,6 +787,10 @@ window.JOURNALS = [
     "links": {
       "official": "https://join.if.uinsgd.ac.id/index.php/join",
       "sinta": "https://sinta.kemdiktisaintek.go.id/journals/profile/1306"
+    },
+    "scopus": {
+      "status": "unknown",
+      "note": "Status Scopus belum diverifikasi dalam direktori ini."
     }
   },
   {
@@ -720,6 +816,10 @@ window.JOURNALS = [
       "official": "https://journals.itb.ac.id/index.php/jictra",
       "sinta": "https://sinta.kemdiktisaintek.go.id/journals/profile/686",
       "doaj": "https://doaj.org/toc/2338-5499"
+    },
+    "scopus": {
+      "status": "unknown",
+      "note": "Status Scopus belum diverifikasi dalam direktori ini."
     }
   },
   {
@@ -749,6 +849,10 @@ window.JOURNALS = [
       "official": "https://e-journal.unair.ac.id/JISEBI",
       "sinta": "https://sinta.kemdiktisaintek.go.id/journals/profile/151",
       "doaj": "https://doaj.org/toc/2443-2555"
+    },
+    "scopus": {
+      "status": "unknown",
+      "note": "Status Scopus belum diverifikasi dalam direktori ini."
     }
   },
   {
@@ -780,6 +884,10 @@ window.JOURNALS = [
     "links": {
       "official": "https://journal.umy.ac.id/index.php/jrc",
       "sinta": "https://sinta.kemdiktisaintek.go.id/journals/profile/8884"
+    },
+    "scopus": {
+      "status": "yes",
+      "note": "Teridentifikasi dalam sumber indeks Scopus/penerbit; status dapat berubah."
     }
   },
   {
@@ -808,6 +916,10 @@ window.JOURNALS = [
     "links": {
       "official": "https://ejournal.undip.ac.id/index.php/jsinbis",
       "sinta": "https://sinta.kemdiktisaintek.go.id/journals/profile/1074"
+    },
+    "scopus": {
+      "status": "unknown",
+      "note": "Status Scopus belum diverifikasi dalam direktori ini."
     }
   },
   {
@@ -836,6 +948,10 @@ window.JOURNALS = [
     "links": {
       "official": "https://jurnalnasional.ump.ac.id/index.php/JUITA",
       "sinta": "https://sinta.kemdiktisaintek.go.id/journals/profile/1153"
+    },
+    "scopus": {
+      "status": "unknown",
+      "note": "Status Scopus belum diverifikasi dalam direktori ini."
     }
   },
   {
@@ -863,6 +979,10 @@ window.JOURNALS = [
     "links": {
       "official": "https://eltikom.poliban.ac.id/index.php/eltikom",
       "sinta": "https://sinta.kemdiktisaintek.go.id/journals/profile/4087"
+    },
+    "scopus": {
+      "status": "unknown",
+      "note": "Status Scopus belum diverifikasi dalam direktori ini."
     }
   },
   {
@@ -891,6 +1011,10 @@ window.JOURNALS = [
     "links": {
       "official": "https://ejournal.gunadarma.ac.id/index.php/infokom",
       "sinta": "https://sinta.kemdiktisaintek.go.id/journals/profile/6701"
+    },
+    "scopus": {
+      "status": "unknown",
+      "note": "Status Scopus belum diverifikasi dalam direktori ini."
     }
   },
   {
@@ -918,6 +1042,10 @@ window.JOURNALS = [
     "links": {
       "official": "https://p3m.sinus.ac.id/jurnal/index.php/e-jurnal_SINUS",
       "sinta": "https://sinta.kemdiktisaintek.go.id/journals/profile/3682"
+    },
+    "scopus": {
+      "status": "unknown",
+      "note": "Status Scopus belum diverifikasi dalam direktori ini."
     }
   },
   {
@@ -945,6 +1073,10 @@ window.JOURNALS = [
     "links": {
       "official": "https://jiki.cs.ui.ac.id/index.php/jiki",
       "sinta": "https://sinta.kemdiktisaintek.go.id/journals/profile/906"
+    },
+    "scopus": {
+      "status": "unknown",
+      "note": "Status Scopus belum diverifikasi dalam direktori ini."
     }
   },
   {
@@ -973,6 +1105,10 @@ window.JOURNALS = [
     "links": {
       "official": "https://iitss.or.id/ojs/index.php/jiksi",
       "sinta": "https://sinta.kemdiktisaintek.go.id/journals/profile/15388"
+    },
+    "scopus": {
+      "status": "unknown",
+      "note": "Status Scopus belum diverifikasi dalam direktori ini."
     }
   },
   {
@@ -1001,6 +1137,10 @@ window.JOURNALS = [
     "links": {
       "official": "https://ejournal.uhb.ac.id/index.php/IKOMTI",
       "sinta": "https://sinta.kemdiktisaintek.go.id/journals/profile/11236"
+    },
+    "scopus": {
+      "status": "unknown",
+      "note": "Status Scopus belum diverifikasi dalam direktori ini."
     }
   },
   {
@@ -1030,6 +1170,10 @@ window.JOURNALS = [
     "links": {
       "official": "https://jim.teknokrat.ac.id/index.php/informatika",
       "sinta": "https://sinta.kemdiktisaintek.go.id/journals/profile/13376"
+    },
+    "scopus": {
+      "status": "unknown",
+      "note": "Status Scopus belum diverifikasi dalam direktori ini."
     }
   },
   {
@@ -1057,6 +1201,10 @@ window.JOURNALS = [
     "links": {
       "official": "https://ejournal.uika-bogor.ac.id/index.php/INOVA-TIF",
       "sinta": "https://sinta.kemdiktisaintek.go.id/journals/profile/8309"
+    },
+    "scopus": {
+      "status": "unknown",
+      "note": "Status Scopus belum diverifikasi dalam direktori ini."
     }
   },
   {
@@ -1085,6 +1233,10 @@ window.JOURNALS = [
     "links": {
       "official": "https://iitss.or.id/ojs/index.php/jjkk",
       "sinta": "https://sinta.kemdiktisaintek.go.id/journals/profile/15387"
+    },
+    "scopus": {
+      "status": "unknown",
+      "note": "Status Scopus belum diverifikasi dalam direktori ini."
     }
   },
   {
@@ -1112,6 +1264,10 @@ window.JOURNALS = [
     "links": {
       "official": "https://journal.unimma.ac.id/index.php/komtika",
       "sinta": "https://sinta.kemdiktisaintek.go.id/journals/profile/7494"
+    },
+    "scopus": {
+      "status": "unknown",
+      "note": "Status Scopus belum diverifikasi dalam direktori ini."
     }
   },
   {
@@ -1141,6 +1297,10 @@ window.JOURNALS = [
       "official": "https://ejournal.undiksha.ac.id/index.php/janapati",
       "sinta": "https://sinta.kemdiktisaintek.go.id/journals/profile/121",
       "doaj": "https://doaj.org/toc/2548-4265"
+    },
+    "scopus": {
+      "status": "unknown",
+      "note": "Status Scopus belum diverifikasi dalam direktori ini."
     }
   },
   {
@@ -1170,6 +1330,10 @@ window.JOURNALS = [
     "links": {
       "official": "https://journal.ugm.ac.id/v3/JNTETI",
       "sinta": "https://sinta.kemdiktisaintek.go.id/journals/profile/831"
+    },
+    "scopus": {
+      "status": "unknown",
+      "note": "Status Scopus belum diverifikasi dalam direktori ini."
     }
   },
   {
@@ -1202,6 +1366,10 @@ window.JOURNALS = [
       "official": "https://jurnal.iaii.or.id/index.php/RESTI",
       "doaj": "https://doaj.org/toc/2580-0760",
       "sinta": "https://sinta.kemdiktisaintek.go.id/journals/profile/3999"
+    },
+    "scopus": {
+      "status": "unknown",
+      "note": "Status Scopus belum diverifikasi dalam direktori ini."
     }
   },
   {
@@ -1229,6 +1397,10 @@ window.JOURNALS = [
     "links": {
       "official": "https://journal.uinjkt.ac.id/index.php/ti",
       "sinta": "https://sinta.kemdiktisaintek.go.id/journals/profile/3038"
+    },
+    "scopus": {
+      "status": "unknown",
+      "note": "Status Scopus belum diverifikasi dalam direktori ini."
     }
   },
   {
@@ -1260,6 +1432,10 @@ window.JOURNALS = [
     "links": {
       "official": "http://jutif.if.unsoed.ac.id/index.php/jurnal",
       "sinta": "https://sinta.kemdiktisaintek.go.id/journals/profile/8538"
+    },
+    "scopus": {
+      "status": "unknown",
+      "note": "Status Scopus belum diverifikasi dalam direktori ini."
     }
   },
   {
@@ -1287,6 +1463,10 @@ window.JOURNALS = [
     "links": {
       "official": "https://jurnal.stmiksznw.ac.id/index.php/teknimedia",
       "sinta": "https://sinta.kemdiktisaintek.go.id/journals/profile/10328"
+    },
+    "scopus": {
+      "status": "unknown",
+      "note": "Status Scopus belum diverifikasi dalam direktori ini."
     }
   },
   {
@@ -1314,6 +1494,10 @@ window.JOURNALS = [
     "links": {
       "official": "https://ojs.unikom.ac.id/index.php/jati",
       "sinta": "https://sinta.kemdiktisaintek.go.id/journals/profile/4952"
+    },
+    "scopus": {
+      "status": "unknown",
+      "note": "Status Scopus belum diverifikasi dalam direktori ini."
     }
   },
   {
@@ -1346,6 +1530,10 @@ window.JOURNALS = [
       "official": "https://jtiik.ub.ac.id/index.php/jtiik",
       "doaj": "https://doaj.org/toc/2355-7699",
       "sinta": "https://sinta.kemdiktisaintek.go.id/journals/profile/1093"
+    },
+    "scopus": {
+      "status": "unknown",
+      "note": "Status Scopus belum diverifikasi dalam direktori ini."
     }
   },
   {
@@ -1375,6 +1563,10 @@ window.JOURNALS = [
     "links": {
       "official": "https://openjournal.unpam.ac.id/index.php/JTSI",
       "sinta": "https://sinta.kemdiktisaintek.go.id/journals/profile/10336"
+    },
+    "scopus": {
+      "status": "unknown",
+      "note": "Status Scopus belum diverifikasi dalam direktori ini."
     }
   },
   {
@@ -1402,6 +1594,10 @@ window.JOURNALS = [
     "links": {
       "official": "https://journal.al-matani.com/index.php/jtisi",
       "sinta": "https://sinta.kemdiktisaintek.go.id/journals/profile/15427"
+    },
+    "scopus": {
+      "status": "unknown",
+      "note": "Status Scopus belum diverifikasi dalam direktori ini."
     }
   },
   {
@@ -1429,6 +1625,10 @@ window.JOURNALS = [
     "links": {
       "official": "https://juti.if.its.ac.id/index.php/juti",
       "sinta": "https://sinta.kemdiktisaintek.go.id/journals/profile/15363"
+    },
+    "scopus": {
+      "status": "unknown",
+      "note": "Status Scopus belum diverifikasi dalam direktori ini."
     }
   },
   {
@@ -1457,6 +1657,10 @@ window.JOURNALS = [
     "links": {
       "official": "https://journal.maranatha.edu/index.php/jutisi",
       "sinta": "https://sinta.kemdiktisaintek.go.id/journals/profile/3410"
+    },
+    "scopus": {
+      "status": "unknown",
+      "note": "Status Scopus belum diverifikasi dalam direktori ini."
     }
   },
   {
@@ -1485,6 +1689,10 @@ window.JOURNALS = [
       "official": "https://journals.ums.ac.id/index.php/khif",
       "doaj": "https://doaj.org/toc/2477-698X",
       "sinta": "https://sinta.kemdiktisaintek.go.id/journals/profile/89"
+    },
+    "scopus": {
+      "status": "unknown",
+      "note": "Status Scopus belum diverifikasi dalam direktori ini."
     }
   },
   {
@@ -1514,6 +1722,10 @@ window.JOURNALS = [
     "links": {
       "official": "https://kinetik.umm.ac.id/index.php/kinetik",
       "sinta": "https://sinta.kemdiktisaintek.go.id/journals/profile/1197"
+    },
+    "scopus": {
+      "status": "unknown",
+      "note": "Status Scopus belum diverifikasi dalam direktori ini."
     }
   },
   {
@@ -1543,7 +1755,11 @@ window.JOURNALS = [
       "official": "https://ejournal3.unud.ac.id/index.php/lontar",
       "sinta": "https://sinta.kemdiktisaintek.go.id/journals/profile/1082"
     },
-    "issueNote": "Terakhir terbit: Agustus 2025"
+    "issueNote": "Terakhir terbit: Agustus 2025",
+    "scopus": {
+      "status": "unknown",
+      "note": "Status Scopus belum diverifikasi dalam direktori ini."
+    }
   },
   {
     "id": "matrik",
@@ -1571,6 +1787,10 @@ window.JOURNALS = [
     "links": {
       "official": "https://journal.universitasbumigora.ac.id/index.php/matrik",
       "sinta": "https://sinta.kemdiktisaintek.go.id/journals/profile/3962"
+    },
+    "scopus": {
+      "status": "unknown",
+      "note": "Status Scopus belum diverifikasi dalam direktori ini."
     }
   },
   {
@@ -1598,6 +1818,10 @@ window.JOURNALS = [
     "links": {
       "official": "http://journal.unipdu.ac.id/index.php/register",
       "sinta": "https://sinta.kemdiktisaintek.go.id/journals/profile/1911"
+    },
+    "scopus": {
+      "status": "unknown",
+      "note": "Status Scopus belum diverifikasi dalam direktori ini."
     }
   },
   {
@@ -1635,6 +1859,10 @@ window.JOURNALS = [
     "links": {
       "official": "https://sistemasi.ftik.unisi.ac.id/index.php/stmsi",
       "sinta": "https://sinta.kemdiktisaintek.go.id/journals/profile/3323"
+    },
+    "scopus": {
+      "status": "unknown",
+      "note": "Status Scopus belum diverifikasi dalam direktori ini."
     }
   },
   {
@@ -1666,6 +1894,10 @@ window.JOURNALS = [
     "links": {
       "official": "https://telkomnika.uad.ac.id/index.php/TELKOMNIKA",
       "sinta": "https://sinta.kemdiktisaintek.go.id/journals/profile/664"
+    },
+    "scopus": {
+      "status": "yes",
+      "note": "Teridentifikasi dalam sumber indeks Scopus/penerbit; status dapat berubah."
     }
   },
   {
@@ -1693,12 +1925,16 @@ window.JOURNALS = [
     "links": {
       "official": "https://journal.universitasbumigora.ac.id/index.php/upgrade",
       "sinta": "https://sinta.kemdiktisaintek.go.id/journals/profile/15407"
+    },
+    "scopus": {
+      "status": "unknown",
+      "note": "Status Scopus belum diverifikasi dalam direktori ini."
     }
   }
 ];
 
 window.JOURNALS_META = {
-  "updatedAt": "2026-12-12T15:29:39+07:00",
+  "updatedAt": "2026-12-12T16:18:37+07:00",
   "timezone": "Asia/Jakarta",
   "timezoneLabel": "WIB"
 };
