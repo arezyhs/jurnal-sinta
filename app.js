@@ -38,6 +38,13 @@
     return '<span class="tag tag-freq">' + esc(label) + "</span>";
   }
 
+  function issueNoteTag(j) {
+    if (!j.issueNote) {
+      return "";
+    }
+    return '<span class="tag tag-unknown">' + esc(j.issueNote) + "</span>";
+  }
+
   function apcTag(j) {
     var a = j.apc || {};
     var title = a.note ? ' title="' + esc(a.note) + '"' : "";
@@ -85,7 +92,7 @@
         '<td class="cell-name">' +
           '<span class="journal-name">' + esc(j.name) + "</span>" +
           '<span class="publisher">' + esc(j.publisher) + "</span>" +
-          '<span class="meta">' + frequencyTag(j) + apcTag(j) + "</span>" +
+          '<span class="meta">' + frequencyTag(j) + apcTag(j) + issueNoteTag(j) + "</span>" +
         "</td>" +
         '<td class="cell-issn" data-label="P-ISSN / E-ISSN"><span class="issn">' + issnCell(j) + "</span></td>" +
         '<td class="cell-scope" data-label="Fokus &amp; Ruang Lingkup"><span class="scope">' + esc(j.scope) + "</span></td>" +

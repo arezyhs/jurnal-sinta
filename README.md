@@ -5,7 +5,8 @@ Situs statis minimalis berisi daftar jurnal informatika Indonesia yang terakredi
 fokus ruang lingkup, frekuensi terbit beserta bulannya, biaya publikasi (APC), dan
 tautan resmi.
 
-Data diperbarui **12 Desember 2026, 14.33 WIB** (62 jurnal).
+Data diperbarui **12 Desember 2026, 15.29 WIB** (59 jurnal). Seluruh entri diverifikasi
+ulang terhadap profil SINTA dan situs resmi masing-masing jurnal pada tanggal tersebut.
 
 ## Menjalankan
 
@@ -52,7 +53,7 @@ node scripts/build-data.mjs
 
 ```json
 {
-  "updatedAt": "2026-12-12T14:33:39+07:00",
+  "updatedAt": "2026-12-12T15:29:39+07:00",
   "timezone": "Asia/Jakarta",
   "timezoneLabel": "WIB"
 }
@@ -69,6 +70,7 @@ node scripts/build-data.mjs
   "eissn": "2527-9165",
   "scope": "…",
   "rank": 1,                       // 1–4
+  "issueNote": "Terakhir terbit: Agustus 2025", // opsional, catatan status terbitan
   "frequency": {
     "count": 2,                    // edisi per tahun; null = belum terverifikasi
     "months": ["Juni", "Desember"],
@@ -90,17 +92,29 @@ node scripts/build-data.mjs
 
 ## Cakupan
 
-Total **62 jurnal**, dengan penambahan terbaru difokuskan pada SINTA 1-2 bidang informatika/ilmu komputer.
+Total **59 jurnal**, dengan penambahan terbaru difokuskan pada SINTA 1-2 bidang informatika/ilmu komputer.
 
 - **SINTA 1 (15):** JOIN, IJECE, IJEECS, IJ-AI, JRC, TELKOMNIKA, Register, IJAIN, JICTRA, IJEEI, CommIT, BEEI, IJPEDS, IJRES, IJASEIT
 - **SINTA 2 (29):** RESTI, JTIIK, JNTETI, JUITA, MATRIK, Kinetik, Lontar, JITK, ELTIKOM, Khazanah, Inovatif, JISEBI, EMITTER, JSINBIS, JIKI, JIKSI, JJKK, JUTIF, Teknimedia, JTI UIN Jakarta, JTISI, IJCCS, JENTIK, JANAPATI, INTENSIF, INFORM, JASIEK, UPGRADE, DECODE
-- **SINTA 3 (10):** JuTISI, JUTI, JISKa, SISTEMASI, Infokom, JIKO, JTSI, IKOMTI, Biner, Computer Journal
-- **SINTA 4 (8):** JATIKA, JATI, Komtika, Sinus, Infotek, JIMP, JurTI, JSISFOTEK
+- **SINTA 3 (11):** JuTISI, JUTI, JISKa, SISTEMASI, Infokom, JIKO, JTSI, IKOMTI, Biner, Computer Journal, Komtika
+- **SINTA 4 (4):** JATIKA, JATI, Sinus, Infotek
 
-> Catatan: JOIN dipindahkan ke SINTA 1 mengikuti profil SINTA resmi (ID 1306) dan
-> halaman *About* jurnal; situs rujukan awal masih menampilkannya di SINTA 2.
-> JurTI juga dikoreksi menjadi *Jurnal Teknologi Informasi*, Universitas Asahan —
-> bukan Informatika Mulawarman seperti pada situs rujukan.
+> Catatan verifikasi 12 Desember 2026:
+> - **Komtika** naik dari SINTA 4 ke **SINTA 3**.
+> - **JurTI** turun ke SINTA 5 dan tidak menerbitkan artikel sejak 2024, sehingga dikeluarkan.
+> - **JSISFOTEK** turun ke SINTA 5, sehingga dikeluarkan dari direktori SINTA 1–4.
+> - **JIMP** tidak menerbitkan edisi baru sejak 2022/2023 (situs resmi dan SINTA), sehingga dikeluarkan.
+> - **Lontar** tetap SINTA 2, tetapi belum menerbitkan edisi baru sejak Agustus 2025; status ini ditandai pada entri.
+> - **JOIN** dipindahkan ke SINTA 1 mengikuti profil SINTA resmi (ID 1306) dan
+>   halaman *About* jurnal; situs rujukan awal masih menampilkannya di SINTA 2.
+> - Frekuensi **JRC** (6x: Jan/Mar/Mei/Jul/Sep/Nov), **TELKOMNIKA**
+>   (6x: Feb/Apr/Jun/Agu/Okt/Des), **Infokom** (3x: Apr/Agu/Des), **JTSI**
+>   (4x: Jan/Apr/Jul/Okt), dan **JIMP** (3x: Mar/Agu/Des) dikoreksi dari situs resmi.
+> - **JICTRA** terbit 3x/tahun, tetapi bulan terbitnya tidak tetap sehingga bulan
+>   dibiarkan belum terverifikasi.
+> - **IKOMTI** hanya memiliki e-ISSN 2746-4237 (tidak ada P-ISSN).
+> - **IJEEI** mencantumkan satu ISSN 2089-3272 (situs menuliskannya sebagai p-ISSN
+>   dan e-ISSN sekaligus); data disimpan sebagai e-ISSN.
 
 ## Sumber & verifikasi
 

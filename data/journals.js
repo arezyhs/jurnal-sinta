@@ -136,7 +136,14 @@ window.JOURNALS = [
     "rank": 1,
     "frequency": {
       "count": 6,
-      "months": [],
+      "months": [
+        "Januari",
+        "Maret",
+        "Mei",
+        "Juli",
+        "September",
+        "November"
+      ],
       "verified": true
     },
     "apc": {
@@ -160,7 +167,14 @@ window.JOURNALS = [
     "rank": 1,
     "frequency": {
       "count": 6,
-      "months": [],
+      "months": [
+        "Februari",
+        "April",
+        "Juni",
+        "Agustus",
+        "Oktober",
+        "Desember"
+      ],
       "verified": true
     },
     "apc": {
@@ -242,7 +256,7 @@ window.JOURNALS = [
     "frequency": {
       "count": 3,
       "months": [],
-      "verified": false
+      "verified": true
     },
     "apc": {
       "status": "paid",
@@ -277,7 +291,7 @@ window.JOURNALS = [
     "apc": {
       "status": "unknown",
       "amount": "",
-      "note": "Biaya publikasi tidak dicantumkan di laman resmi jurnal; konfirmasi langsung ke editor.",
+      "note": "Laman resmi hanya mencantumkan p-ISSN/e-ISSN 2089-3272 tanpa nominal biaya; konfirmasi ke editor.",
       "verified": false
     },
     "links": {
@@ -606,7 +620,8 @@ window.JOURNALS = [
       "verified": true
     },
     "links": {
-      "official": "https://kinetik.umm.ac.id/index.php/kinetik"
+      "official": "https://kinetik.umm.ac.id/index.php/kinetik",
+      "sinta": "https://sinta.kemdiktisaintek.go.id/journals/profile/1197"
     }
   },
   {
@@ -635,7 +650,8 @@ window.JOURNALS = [
     "links": {
       "official": "https://ejournal3.unud.ac.id/index.php/lontar",
       "sinta": "https://sinta.kemdiktisaintek.go.id/journals/profile/1082"
-    }
+    },
+    "issueNote": "Terakhir terbit: Agustus 2025"
   },
   {
     "id": "jitk",
@@ -739,8 +755,8 @@ window.JOURNALS = [
     },
     "apc": {
       "status": "unknown",
-      "amount": "Belum terverifikasi",
-      "note": "Halaman biaya belum dapat diakses saat verifikasi.",
+      "amount": "",
+      "note": "Menu Publication Fee tidak menampilkan nominal biaya.",
       "verified": false
     },
     "links": {
@@ -880,7 +896,7 @@ window.JOURNALS = [
     "apc": {
       "status": "unknown",
       "amount": "",
-      "note": "Biaya publikasi belum dicantumkan di situs resmi.",
+      "note": "Tidak ada informasi biaya publikasi di laman resmi jurnal.",
       "verified": false
     },
     "links": {
@@ -1191,7 +1207,7 @@ window.JOURNALS = [
     "apc": {
       "status": "unknown",
       "amount": "",
-      "note": "Tidak ditemukan informasi biaya publikasi di laman resmi jurnal.",
+      "note": "Laman resmi tidak mencantumkan nominal biaya publikasi.",
       "verified": false
     },
     "links": {
@@ -1246,7 +1262,7 @@ window.JOURNALS = [
     "apc": {
       "status": "unknown",
       "amount": "",
-      "note": "Tidak ditemukan informasi biaya publikasi di laman resmi jurnal.",
+      "note": "Laman resmi tidak mencantumkan nominal biaya publikasi.",
       "verified": false
     },
     "links": {
@@ -1385,14 +1401,18 @@ window.JOURNALS = [
     "rank": 3,
     "frequency": {
       "count": 3,
-      "months": [],
-      "verified": false
+      "months": [
+        "April",
+        "Agustus",
+        "Desember"
+      ],
+      "verified": true
     },
     "apc": {
-      "status": "unknown",
-      "amount": "Belum terverifikasi",
-      "note": "Situs jurnal tidak dapat diakses langsung saat verifikasi.",
-      "verified": false
+      "status": "paid",
+      "amount": "IDR 1.000.000",
+      "note": "Dibayar setelah naskah diterima, untuk mendukung proses editorial dan publikasi.",
+      "verified": true
     },
     "links": {
       "official": "https://ejournal.gunadarma.ac.id/index.php/infokom",
@@ -1436,15 +1456,20 @@ window.JOURNALS = [
     "scope": "Teknologi sistem informasi dan aplikasi.",
     "rank": 3,
     "frequency": {
-      "count": null,
-      "months": [],
-      "verified": false
+      "count": 4,
+      "months": [
+        "Januari",
+        "April",
+        "Juli",
+        "Oktober"
+      ],
+      "verified": true
     },
     "apc": {
-      "status": "unknown",
-      "amount": "Belum terverifikasi",
-      "note": "Situs terlindungi Cloudflare saat verifikasi.",
-      "verified": false
+      "status": "paid",
+      "amount": "IDR 1.200.000",
+      "note": "Berlaku sejak 1 Januari 2025 untuk penulis Indonesia. Gratis bila ada penulis dari institusi luar negeri.",
+      "verified": true
     },
     "links": {
       "official": "https://openjournal.unpam.ac.id/index.php/JTSI",
@@ -1456,7 +1481,7 @@ window.JOURNALS = [
     "name": "Jurnal Ilmu Komputer dan Teknologi (IKOMTI)",
     "publisher": "LPPM Universitas Harapan Bangsa",
     "pissn": null,
-    "eissn": null,
+    "eissn": "2746-4237",
     "scope": "Ilmu komputer, sistem informasi, dan teknologi informasi.",
     "rank": 3,
     "frequency": {
@@ -1475,7 +1500,8 @@ window.JOURNALS = [
       "verified": true
     },
     "links": {
-      "official": "https://ejournal.uhb.ac.id/index.php/IKOMTI"
+      "official": "https://ejournal.uhb.ac.id/index.php/IKOMTI",
+      "sinta": "https://sinta.kemdiktisaintek.go.id/journals/profile/11236"
     }
   },
   {
@@ -1528,7 +1554,35 @@ window.JOURNALS = [
       "verified": true
     },
     "links": {
-      "official": "https://journal.ypmma.org/index.php/cj"
+      "official": "https://journal.ypmma.org/index.php/cj",
+      "sinta": "https://sinta.kemdiktisaintek.go.id/journals/profile/18541"
+    }
+  },
+  {
+    "id": "komtika",
+    "name": "Jurnal Komtika (Komputasi dan Informatika)",
+    "publisher": "Universitas Muhammadiyah Magelang",
+    "pissn": "2580-2852",
+    "eissn": "2580-734X",
+    "scope": "Komputasi dan informatika.",
+    "rank": 3,
+    "frequency": {
+      "count": 2,
+      "months": [
+        "Mei",
+        "November"
+      ],
+      "verified": true
+    },
+    "apc": {
+      "status": "paid",
+      "amount": "IDR 500.000",
+      "note": "Berlaku sejak 1 Januari 2026, tanpa waiver.",
+      "verified": true
+    },
+    "links": {
+      "official": "https://journal.unimma.ac.id/index.php/komtika",
+      "sinta": "https://sinta.kemdiktisaintek.go.id/journals/profile/7494"
     }
   },
   {
@@ -1583,34 +1637,8 @@ window.JOURNALS = [
       "verified": true
     },
     "links": {
-      "official": "https://ojs.unikom.ac.id/index.php/jati"
-    }
-  },
-  {
-    "id": "komtika",
-    "name": "Jurnal Komtika (Komputasi dan Informatika)",
-    "publisher": "Universitas Muhammadiyah Magelang",
-    "pissn": "2580-2852",
-    "eissn": "2580-734X",
-    "scope": "Komputasi dan informatika.",
-    "rank": 4,
-    "frequency": {
-      "count": 2,
-      "months": [
-        "Mei",
-        "November"
-      ],
-      "verified": true
-    },
-    "apc": {
-      "status": "paid",
-      "amount": "IDR 500.000",
-      "note": "Berlaku sejak 1 Januari 2026, tanpa waiver.",
-      "verified": true
-    },
-    "links": {
-      "official": "https://journal.unimma.ac.id/index.php/komtika",
-      "sinta": "https://sinta.kemdiktisaintek.go.id/journals/profile/7494"
+      "official": "https://ojs.unikom.ac.id/index.php/jati",
+      "sinta": "https://sinta.kemdiktisaintek.go.id/journals/profile/4952"
     }
   },
   {
@@ -1622,9 +1650,12 @@ window.JOURNALS = [
     "scope": "Ilmu komputer dan informatika.",
     "rank": 4,
     "frequency": {
-      "count": null,
-      "months": [],
-      "verified": false
+      "count": 2,
+      "months": [
+        "Januari",
+        "Juli"
+      ],
+      "verified": true
     },
     "apc": {
       "status": "paid",
@@ -1633,7 +1664,8 @@ window.JOURNALS = [
       "verified": true
     },
     "links": {
-      "official": "https://p3m.sinus.ac.id/jurnal/index.php/e-jurnal_SINUS"
+      "official": "https://p3m.sinus.ac.id/jurnal/index.php/e-jurnal_SINUS",
+      "sinta": "https://sinta.kemdiktisaintek.go.id/journals/profile/3682"
     }
   },
   {
@@ -1662,84 +1694,11 @@ window.JOURNALS = [
       "official": "https://e-journal.hamzanwadi.ac.id/index.php/infotek",
       "sinta": "https://sinta.kemdiktisaintek.go.id/journals/profile/7721"
     }
-  },
-  {
-    "id": "jimp",
-    "name": "Jurnal Informatika Merdeka Pasuruan (JIMP)",
-    "publisher": "LPPM Universitas Merdeka Pasuruan",
-    "pissn": "2502-5716",
-    "eissn": "2503-1945",
-    "scope": "Informatika.",
-    "rank": 4,
-    "frequency": {
-      "count": null,
-      "months": [],
-      "verified": false
-    },
-    "apc": {
-      "status": "unknown",
-      "amount": "Belum terverifikasi",
-      "note": "Situs jurnal tidak dapat diakses saat verifikasi.",
-      "verified": false
-    },
-    "links": {
-      "official": "https://jurnal.unmerpas.ac.id/index.php/informatika",
-      "sinta": "https://sinta.kemdiktisaintek.go.id/journals/profile/7281"
-    }
-  },
-  {
-    "id": "jurti",
-    "name": "Jurnal Teknologi Informasi (JurTI)",
-    "publisher": "Universitas Asahan",
-    "pissn": "2580-7927",
-    "eissn": "2615-2738",
-    "scope": "Teknologi informasi.",
-    "rank": 4,
-    "frequency": {
-      "count": 2,
-      "months": [
-        "Juni",
-        "Desember"
-      ],
-      "verified": true
-    },
-    "apc": {
-      "status": "unknown",
-      "amount": "Submission gratis",
-      "note": "Pendaftaran dan submission gratis; biaya publikasi belum terverifikasi.",
-      "verified": false
-    },
-    "links": {
-      "official": "https://jurnal.una.ac.id/index.php/jurti"
-    }
-  },
-  {
-    "id": "jsisfotek",
-    "name": "Jurnal Sistim Informasi dan Teknologi (JSISFOTEK)",
-    "publisher": "Seulanga System Publisher (Universitas Malikussaleh)",
-    "pissn": null,
-    "eissn": "2686-3154",
-    "scope": "Sistem informasi dan teknologi.",
-    "rank": 4,
-    "frequency": {
-      "count": 4,
-      "months": [],
-      "verified": true
-    },
-    "apc": {
-      "status": "paid",
-      "amount": "IDR 750.000 / USD 45",
-      "note": "Biaya publikasi IDR 750.000 untuk penulis domestik; USD 45 internasional.",
-      "verified": true
-    },
-    "links": {
-      "official": "https://jsisfotek.org/index.php/JSISFOTEK"
-    }
   }
 ];
 
 window.JOURNALS_META = {
-  "updatedAt": "2026-12-12T14:33:39+07:00",
+  "updatedAt": "2026-12-12T15:29:39+07:00",
   "timezone": "Asia/Jakarta",
   "timezoneLabel": "WIB"
 };
