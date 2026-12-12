@@ -200,15 +200,16 @@ main { padding: 32px 0 64px; }
 
 table {
   width: 100%;
+  min-width: 960px;
   table-layout: fixed;
   border-collapse: collapse;
   font-size: 14px;
 }
 
 thead th:nth-child(1) { width: 5%; }
-thead th:nth-child(2) { width: 30%; }
-thead th:nth-child(3) { width: 11%; }
-thead th:nth-child(4) { width: 29%; }
+thead th:nth-child(2) { width: 27%; }
+thead th:nth-child(3) { width: 15%; }
+thead th:nth-child(4) { width: 28%; }
 thead th:nth-child(5) { width: 9%; }
 thead th:nth-child(6) { width: 16%; }
 
@@ -288,6 +289,7 @@ td.col-no {
 .tag-paid { color: #92400e; background: #fef3c7; }
 .tag-scopus { color: #075985; background: #e0f2fe; }
 .tag-scopus-old { color: #7c2d12; background: #ffedd5; }
+.tag-no-scopus { color: #57534e; background: #f5f5f4; border: 1px solid #e7e5e4; }
 .tag-unknown { color: var(--muted); background: #f1ede8; }
 
 /* ISSN */
@@ -365,6 +367,7 @@ td.col-no {
 
   .table-wrap { overflow: visible; background: transparent; border: 0; box-shadow: none; }
   table, thead, tbody, tr, td { display: block; width: 100%; }
+  table { min-width: 0; }
   thead { display: none; }
 
   tbody tr {

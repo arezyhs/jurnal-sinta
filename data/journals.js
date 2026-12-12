@@ -27,10 +27,10 @@ window.JOURNALS = [
       "sinta": "https://sinta.kemdiktisaintek.go.id/journals/profile/15561"
     },
     "scopus": {
-      "status": "unknown",
+      "status": "no",
       "quartile": "",
       "source": "",
-      "note": "Belum ditemukan bukti terverifikasi dari SCImago/Scopus untuk entri ini."
+      "note": "Tidak ditemukan pada SCImago Journal & Country Rank (berbasis Scopus) melalui penelusuran ISSN, 12 Desember 2026; tidak termasuk daftar 315 jurnal Indonesia pada data Scopus 2025."
     }
   },
   {
@@ -67,7 +67,7 @@ window.JOURNALS = [
       "status": "yes",
       "quartile": "Q3",
       "source": "https://www.scimagojr.com/journalsearch.php?q=21100826382&tip=sid&clean=0",
-      "note": "SCImago Journal & Country Rank: SJR 2025, best quartile Q3; data berbasis Scopus."
+      "note": "SCImago Journal & Country Rank: SJR 2025 0.326, best quartile Q3; coverage 2017–2026. Data berbasis Scopus."
     }
   },
   {
@@ -98,10 +98,10 @@ window.JOURNALS = [
       "doaj": "https://doaj.org/toc/2460-7010"
     },
     "scopus": {
-      "status": "unknown",
-      "quartile": "",
-      "source": "",
-      "note": "Belum ditemukan bukti terverifikasi dari SCImago/Scopus untuk entri ini."
+      "status": "yes",
+      "quartile": "Q3",
+      "source": "https://www.scimagojr.com/journalsearch.php?q=21101070780&tip=sid&clean=0",
+      "note": "SCImago Journal & Country Rank: SJR 2025 0.225, best quartile Q3; coverage 2019–2025. Data berbasis Scopus."
     }
   },
   {
@@ -131,10 +131,10 @@ window.JOURNALS = [
       "sinta": "https://sinta.kemdiktisaintek.go.id/journals/profile/18541"
     },
     "scopus": {
-      "status": "unknown",
+      "status": "no",
       "quartile": "",
       "source": "",
-      "note": "Belum ditemukan bukti terverifikasi dari SCImago/Scopus untuk entri ini."
+      "note": "Tidak ditemukan pada SCImago Journal & Country Rank (berbasis Scopus) melalui penelusuran ISSN, 12 Desember 2026; tidak termasuk daftar 315 jurnal Indonesia pada data Scopus 2025."
     }
   },
   {
@@ -165,10 +165,10 @@ window.JOURNALS = [
       "sinta": "https://sinta.kemdiktisaintek.go.id/journals/profile/9619"
     },
     "scopus": {
-      "status": "unknown",
+      "status": "no",
       "quartile": "",
       "source": "",
-      "note": "Belum ditemukan bukti terverifikasi dari SCImago/Scopus untuk entri ini."
+      "note": "Tidak ditemukan pada SCImago Journal & Country Rank (berbasis Scopus) melalui penelusuran ISSN, 12 Desember 2026; tidak termasuk daftar 315 jurnal Indonesia pada data Scopus 2025."
     }
   },
   {
@@ -199,10 +199,10 @@ window.JOURNALS = [
       "doaj": "https://doaj.org/toc/2443-1168"
     },
     "scopus": {
-      "status": "unknown",
+      "status": "no",
       "quartile": "",
       "source": "",
-      "note": "Belum ditemukan bukti terverifikasi dari SCImago/Scopus untuk entri ini."
+      "note": "Tidak ditemukan pada SCImago Journal & Country Rank (berbasis Scopus) melalui penelusuran ISSN, 12 Desember 2026; tidak termasuk daftar 315 jurnal Indonesia pada data Scopus 2025."
     }
   },
   {
@@ -239,7 +239,7 @@ window.JOURNALS = [
       "status": "yes",
       "quartile": "Q3",
       "source": "https://www.scimagojr.com/journalsearch.php?q=21100901206&tip=sid&clean=0",
-      "note": "SCImago Journal & Country Rank: SJR 2025, best quartile Q3; data berbasis Scopus."
+      "note": "SCImago Journal & Country Rank: SJR 2025 0.247, best quartile Q3; coverage 2018–2025. Data berbasis Scopus."
     }
   },
   {
@@ -272,10 +272,10 @@ window.JOURNALS = [
       "sinta": "https://sinta.kemdiktisaintek.go.id/journals/profile/1075"
     },
     "scopus": {
-      "status": "unknown",
+      "status": "no",
       "quartile": "",
       "source": "",
-      "note": "Belum ditemukan bukti terverifikasi dari SCImago/Scopus untuk entri ini."
+      "note": "Tidak ditemukan pada SCImago Journal & Country Rank (berbasis Scopus) melalui penelusuran ISSN, 12 Desember 2026; tidak termasuk daftar 315 jurnal Indonesia pada data Scopus 2025."
     }
   },
   {
@@ -318,7 +318,7 @@ window.JOURNALS = [
       "status": "discontinued",
       "quartile": "",
       "source": "https://www.scimagojr.com/journalsearch.php?q=21100799500&tip=sid&clean=0",
-      "note": "SCImago menyatakan discontinued in Scopus sejak 2025; jangan dianggap sebagai indeksasi Scopus aktif."
+      "note": "SCImago Journal & Country Rank: discontinued in Scopus as of 2025; coverage 2014–2025. Jurnal ini tidak dihitung sebagai Scopus aktif."
     }
   },
   {
@@ -353,7 +353,7 @@ window.JOURNALS = [
       "status": "yes",
       "quartile": "Q3",
       "source": "https://www.scimagojr.com/journalsearch.php?q=21100826383&tip=sid&clean=0",
-      "note": "SCImago Journal & Country Rank: SJR 2025, best quartile Q3; data berbasis Scopus."
+      "note": "SCImago Journal & Country Rank: SJR 2025 0.237, best quartile Q3; coverage 2017–2025. Data berbasis Scopus."
     }
   },
   {
@@ -384,10 +384,10 @@ window.JOURNALS = [
       "doaj": "https://doaj.org/toc/2581-0367"
     },
     "scopus": {
-      "status": "unknown",
+      "status": "no",
       "quartile": "",
       "source": "",
-      "note": "Belum ditemukan bukti terverifikasi dari SCImago/Scopus untuk entri ini."
+      "note": "Tidak ditemukan pada SCImago Journal & Country Rank (berbasis Scopus) melalui penelusuran ISSN, 12 Desember 2026; tidak termasuk daftar 315 jurnal Indonesia pada data Scopus 2025."
     }
   },
   {
@@ -417,10 +417,10 @@ window.JOURNALS = [
       "sinta": "https://sinta.kemdiktisaintek.go.id/journals/profile/7721"
     },
     "scopus": {
-      "status": "unknown",
+      "status": "no",
       "quartile": "",
       "source": "",
-      "note": "Belum ditemukan bukti terverifikasi dari SCImago/Scopus untuk entri ini."
+      "note": "Tidak ditemukan pada SCImago Journal & Country Rank (berbasis Scopus) melalui penelusuran ISSN, 12 Desember 2026; tidak termasuk daftar 315 jurnal Indonesia pada data Scopus 2025."
     }
   },
   {
@@ -451,10 +451,10 @@ window.JOURNALS = [
       "doaj": "https://doaj.org/toc/2549-6824"
     },
     "scopus": {
-      "status": "unknown",
+      "status": "no",
       "quartile": "",
       "source": "",
-      "note": "Belum ditemukan bukti terverifikasi dari SCImago/Scopus untuk entri ini."
+      "note": "Tidak ditemukan pada SCImago Journal & Country Rank (berbasis Scopus) melalui penelusuran ISSN, 12 Desember 2026; tidak termasuk daftar 315 jurnal Indonesia pada data Scopus 2025."
     }
   },
   {
@@ -490,7 +490,7 @@ window.JOURNALS = [
       "status": "yes",
       "quartile": "Q3",
       "source": "https://www.scimagojr.com/journalsearch.php?q=21100890645&tip=sid&clean=0",
-      "note": "SCImago Journal & Country Rank: SJR 2025, best quartile Q3; data berbasis Scopus."
+      "note": "SCImago Journal & Country Rank: SJR 2025 0.296, best quartile Q3; coverage 2015–2025. Data berbasis Scopus."
     }
   },
   {
@@ -525,9 +525,9 @@ window.JOURNALS = [
     },
     "scopus": {
       "status": "discontinued",
-      "quartile": "Q2",
+      "quartile": "",
       "source": "https://www.scimagojr.com/journalsearch.php?q=21100373959&tip=sid&clean=0",
-      "note": "SCImago menyatakan discontinued in Scopus; jangan dianggap sebagai indeksasi Scopus aktif."
+      "note": "SCImago Journal & Country Rank: discontinued in Scopus as of 2025; coverage 2014–2025. Jurnal ini tidak dihitung sebagai Scopus aktif."
     }
   },
   {
@@ -562,7 +562,7 @@ window.JOURNALS = [
       "status": "yes",
       "quartile": "Q3",
       "source": "https://www.scimagojr.com/journalsearch.php?q=21100258382&tip=sid&clean=0",
-      "note": "SCImago Journal & Country Rank: SJR 2025, best quartile Q3; data berbasis Scopus."
+      "note": "SCImago Journal & Country Rank: SJR 2025 0.235, best quartile Q3; coverage 2011–2025. Data berbasis Scopus."
     }
   },
   {
@@ -596,7 +596,7 @@ window.JOURNALS = [
       "status": "yes",
       "quartile": "Q4",
       "source": "https://www.scimagojr.com/journalsearch.php?q=21101061447&tip=sid&clean=0",
-      "note": "SCImago Journal & Country Rank: SJR 2025, best quartile Q4; data berbasis Scopus."
+      "note": "SCImago Journal & Country Rank: SJR 2025 0.203, best quartile Q4; coverage 2019–2025. Data berbasis Scopus."
     }
   },
   {
@@ -633,7 +633,7 @@ window.JOURNALS = [
       "status": "yes",
       "quartile": "Q3",
       "source": "https://www.scimagojr.com/journalsearch.php?q=21100463068&tip=sid&clean=0",
-      "note": "SCImago Journal & Country Rank: SJR 2025, best quartile Q3; data berbasis Scopus."
+      "note": "SCImago Journal & Country Rank: SJR 2025 0.190, best quartile Q3; coverage 2015–2026. Data berbasis Scopus."
     }
   },
   {
@@ -663,10 +663,10 @@ window.JOURNALS = [
       "sinta": "https://sinta.kemdiktisaintek.go.id/journals/profile/10956"
     },
     "scopus": {
-      "status": "unknown",
+      "status": "no",
       "quartile": "",
       "source": "",
-      "note": "Belum ditemukan bukti terverifikasi dari SCImago/Scopus untuk entri ini."
+      "note": "Tidak ditemukan pada SCImago Journal & Country Rank (berbasis Scopus) melalui penelusuran ISSN, 12 Desember 2026; tidak termasuk daftar 315 jurnal Indonesia pada data Scopus 2025."
     }
   },
   {
@@ -698,10 +698,10 @@ window.JOURNALS = [
       "sinta": "https://sinta.kemdiktisaintek.go.id/journals/profile/15461"
     },
     "scopus": {
-      "status": "unknown",
+      "status": "no",
       "quartile": "",
       "source": "",
-      "note": "Belum ditemukan bukti terverifikasi dari SCImago/Scopus untuk entri ini."
+      "note": "Tidak ditemukan pada SCImago Journal & Country Rank (berbasis Scopus) melalui penelusuran ISSN, 12 Desember 2026; tidak termasuk daftar 315 jurnal Indonesia pada data Scopus 2025."
     }
   },
   {
@@ -732,10 +732,10 @@ window.JOURNALS = [
       "sinta": "https://sinta.kemdiktisaintek.go.id/journals/profile/9861"
     },
     "scopus": {
-      "status": "unknown",
+      "status": "no",
       "quartile": "",
       "source": "",
-      "note": "Belum ditemukan bukti terverifikasi dari SCImago/Scopus untuk entri ini."
+      "note": "Tidak ditemukan pada SCImago Journal & Country Rank (berbasis Scopus) melalui penelusuran ISSN, 12 Desember 2026; tidak termasuk daftar 315 jurnal Indonesia pada data Scopus 2025."
     }
   },
   {
@@ -767,10 +767,10 @@ window.JOURNALS = [
       "sinta": "https://sinta.kemdiktisaintek.go.id/journals/profile/3521"
     },
     "scopus": {
-      "status": "unknown",
+      "status": "no",
       "quartile": "",
       "source": "",
-      "note": "Belum ditemukan bukti terverifikasi dari SCImago/Scopus untuk entri ini."
+      "note": "Tidak ditemukan pada SCImago Journal & Country Rank (berbasis Scopus) melalui penelusuran ISSN, 12 Desember 2026; tidak termasuk daftar 315 jurnal Indonesia pada data Scopus 2025."
     }
   },
   {
@@ -802,10 +802,10 @@ window.JOURNALS = [
       "sinta": "https://sinta.kemdiktisaintek.go.id/journals/profile/5133"
     },
     "scopus": {
-      "status": "unknown",
+      "status": "no",
       "quartile": "",
       "source": "",
-      "note": "Belum ditemukan bukti terverifikasi dari SCImago/Scopus untuk entri ini."
+      "note": "Tidak ditemukan pada SCImago Journal & Country Rank (berbasis Scopus) melalui penelusuran ISSN, 12 Desember 2026; tidak termasuk daftar 315 jurnal Indonesia pada data Scopus 2025."
     }
   },
   {
@@ -838,7 +838,7 @@ window.JOURNALS = [
       "status": "yes",
       "quartile": "Q3",
       "source": "https://www.scimagojr.com/journalsearch.php?q=21101283808&tip=sid&clean=0",
-      "note": "SCImago Journal & Country Rank: SJR 2025, best quartile Q3; data berbasis Scopus."
+      "note": "SCImago Journal & Country Rank: SJR 2025 0.169, best quartile Q3; coverage 2022–2025. Data berbasis Scopus."
     }
   },
   {
@@ -869,7 +869,7 @@ window.JOURNALS = [
       "status": "yes",
       "quartile": "Q4",
       "source": "https://www.scimagojr.com/journalsearch.php?q=21100268428&tip=sid&clean=0",
-      "note": "SCImago Journal & Country Rank: SJR 2025, Q4; coverage tercatat 2013�2025."
+      "note": "SCImago Journal & Country Rank: SJR 2025 0.160, best quartile Q4; coverage 2013–2025. Data berbasis Scopus."
     }
   },
   {
@@ -904,7 +904,7 @@ window.JOURNALS = [
       "status": "yes",
       "quartile": "Q2",
       "source": "https://www.scimagojr.com/journalsearch.php?q=21101152758&tip=sid&clean=0",
-      "note": "SCImago Journal & Country Rank: SJR 2025, best quartile Q2; data berbasis Scopus."
+      "note": "SCImago Journal & Country Rank: SJR 2025 0.383, best quartile Q2; coverage 2023–2025. Data berbasis Scopus."
     }
   },
   {
@@ -941,7 +941,7 @@ window.JOURNALS = [
       "status": "yes",
       "quartile": "Q2",
       "source": "https://www.scimagojr.com/journalsearch.php?q=21101058819&tip=sid&clean=0",
-      "note": "SCImago Journal & Country Rank: SJR 2025, best quartile Q2; data berbasis Scopus."
+      "note": "SCImago Journal & Country Rank: SJR 2025 0.432, best quartile Q2; coverage 2020–2025. Data berbasis Scopus."
     }
   },
   {
@@ -972,10 +972,10 @@ window.JOURNALS = [
       "sinta": "https://sinta.kemdiktisaintek.go.id/journals/profile/1074"
     },
     "scopus": {
-      "status": "unknown",
+      "status": "no",
       "quartile": "",
       "source": "",
-      "note": "Belum ditemukan bukti terverifikasi dari SCImago/Scopus untuk entri ini."
+      "note": "Tidak ditemukan pada SCImago Journal & Country Rank (berbasis Scopus) melalui penelusuran ISSN, 12 Desember 2026; tidak termasuk daftar 315 jurnal Indonesia pada data Scopus 2025."
     }
   },
   {
@@ -1006,10 +1006,10 @@ window.JOURNALS = [
       "sinta": "https://sinta.kemdiktisaintek.go.id/journals/profile/1153"
     },
     "scopus": {
-      "status": "unknown",
+      "status": "no",
       "quartile": "",
       "source": "",
-      "note": "Belum ditemukan bukti terverifikasi dari SCImago/Scopus untuk entri ini."
+      "note": "Tidak ditemukan pada SCImago Journal & Country Rank (berbasis Scopus) melalui penelusuran ISSN, 12 Desember 2026; tidak termasuk daftar 315 jurnal Indonesia pada data Scopus 2025."
     }
   },
   {
@@ -1039,10 +1039,10 @@ window.JOURNALS = [
       "sinta": "https://sinta.kemdiktisaintek.go.id/journals/profile/4087"
     },
     "scopus": {
-      "status": "unknown",
+      "status": "no",
       "quartile": "",
       "source": "",
-      "note": "Belum ditemukan bukti terverifikasi dari SCImago/Scopus untuk entri ini."
+      "note": "Tidak ditemukan pada SCImago Journal & Country Rank (berbasis Scopus) melalui penelusuran ISSN, 12 Desember 2026; tidak termasuk daftar 315 jurnal Indonesia pada data Scopus 2025."
     }
   },
   {
@@ -1073,10 +1073,10 @@ window.JOURNALS = [
       "sinta": "https://sinta.kemdiktisaintek.go.id/journals/profile/6701"
     },
     "scopus": {
-      "status": "unknown",
+      "status": "no",
       "quartile": "",
       "source": "",
-      "note": "Belum ditemukan bukti terverifikasi dari SCImago/Scopus untuk entri ini."
+      "note": "Tidak ditemukan pada SCImago Journal & Country Rank (berbasis Scopus) melalui penelusuran ISSN, 12 Desember 2026; tidak termasuk daftar 315 jurnal Indonesia pada data Scopus 2025."
     }
   },
   {
@@ -1106,10 +1106,10 @@ window.JOURNALS = [
       "sinta": "https://sinta.kemdiktisaintek.go.id/journals/profile/3682"
     },
     "scopus": {
-      "status": "unknown",
+      "status": "no",
       "quartile": "",
       "source": "",
-      "note": "Belum ditemukan bukti terverifikasi dari SCImago/Scopus untuk entri ini."
+      "note": "Tidak ditemukan pada SCImago Journal & Country Rank (berbasis Scopus) melalui penelusuran ISSN, 12 Desember 2026; tidak termasuk daftar 315 jurnal Indonesia pada data Scopus 2025."
     }
   },
   {
@@ -1139,10 +1139,10 @@ window.JOURNALS = [
       "sinta": "https://sinta.kemdiktisaintek.go.id/journals/profile/906"
     },
     "scopus": {
-      "status": "unknown",
+      "status": "no",
       "quartile": "",
       "source": "",
-      "note": "Belum ditemukan bukti terverifikasi dari SCImago/Scopus untuk entri ini."
+      "note": "Tidak ditemukan pada SCImago Journal & Country Rank (berbasis Scopus) melalui penelusuran ISSN, 12 Desember 2026; tidak termasuk daftar 315 jurnal Indonesia pada data Scopus 2025."
     }
   },
   {
@@ -1173,10 +1173,10 @@ window.JOURNALS = [
       "sinta": "https://sinta.kemdiktisaintek.go.id/journals/profile/15388"
     },
     "scopus": {
-      "status": "unknown",
+      "status": "no",
       "quartile": "",
       "source": "",
-      "note": "Belum ditemukan bukti terverifikasi dari SCImago/Scopus untuk entri ini."
+      "note": "Tidak ditemukan pada SCImago Journal & Country Rank (berbasis Scopus) melalui penelusuran ISSN, 12 Desember 2026; tidak termasuk daftar 315 jurnal Indonesia pada data Scopus 2025."
     }
   },
   {
@@ -1207,10 +1207,10 @@ window.JOURNALS = [
       "sinta": "https://sinta.kemdiktisaintek.go.id/journals/profile/11236"
     },
     "scopus": {
-      "status": "unknown",
+      "status": "no",
       "quartile": "",
       "source": "",
-      "note": "Belum ditemukan bukti terverifikasi dari SCImago/Scopus untuk entri ini."
+      "note": "Tidak ditemukan pada SCImago Journal & Country Rank (berbasis Scopus) melalui penelusuran ISSN, 12 Desember 2026; tidak termasuk daftar 315 jurnal Indonesia pada data Scopus 2025."
     }
   },
   {
@@ -1242,10 +1242,10 @@ window.JOURNALS = [
       "sinta": "https://sinta.kemdiktisaintek.go.id/journals/profile/13376"
     },
     "scopus": {
-      "status": "unknown",
+      "status": "no",
       "quartile": "",
       "source": "",
-      "note": "Belum ditemukan bukti terverifikasi dari SCImago/Scopus untuk entri ini."
+      "note": "Tidak ditemukan pada SCImago Journal & Country Rank (berbasis Scopus) melalui penelusuran ISSN, 12 Desember 2026; tidak termasuk daftar 315 jurnal Indonesia pada data Scopus 2025."
     }
   },
   {
@@ -1275,10 +1275,10 @@ window.JOURNALS = [
       "sinta": "https://sinta.kemdiktisaintek.go.id/journals/profile/8309"
     },
     "scopus": {
-      "status": "unknown",
+      "status": "no",
       "quartile": "",
       "source": "",
-      "note": "Belum ditemukan bukti terverifikasi dari SCImago/Scopus untuk entri ini."
+      "note": "Tidak ditemukan pada SCImago Journal & Country Rank (berbasis Scopus) melalui penelusuran ISSN, 12 Desember 2026; tidak termasuk daftar 315 jurnal Indonesia pada data Scopus 2025."
     }
   },
   {
@@ -1309,10 +1309,10 @@ window.JOURNALS = [
       "sinta": "https://sinta.kemdiktisaintek.go.id/journals/profile/15387"
     },
     "scopus": {
-      "status": "unknown",
+      "status": "no",
       "quartile": "",
       "source": "",
-      "note": "Belum ditemukan bukti terverifikasi dari SCImago/Scopus untuk entri ini."
+      "note": "Tidak ditemukan pada SCImago Journal & Country Rank (berbasis Scopus) melalui penelusuran ISSN, 12 Desember 2026; tidak termasuk daftar 315 jurnal Indonesia pada data Scopus 2025."
     }
   },
   {
@@ -1342,10 +1342,10 @@ window.JOURNALS = [
       "sinta": "https://sinta.kemdiktisaintek.go.id/journals/profile/7494"
     },
     "scopus": {
-      "status": "unknown",
+      "status": "no",
       "quartile": "",
       "source": "",
-      "note": "Belum ditemukan bukti terverifikasi dari SCImago/Scopus untuk entri ini."
+      "note": "Tidak ditemukan pada SCImago Journal & Country Rank (berbasis Scopus) melalui penelusuran ISSN, 12 Desember 2026; tidak termasuk daftar 315 jurnal Indonesia pada data Scopus 2025."
     }
   },
   {
@@ -1377,10 +1377,10 @@ window.JOURNALS = [
       "doaj": "https://doaj.org/toc/2548-4265"
     },
     "scopus": {
-      "status": "unknown",
+      "status": "no",
       "quartile": "",
       "source": "",
-      "note": "Belum ditemukan bukti terverifikasi dari SCImago/Scopus untuk entri ini."
+      "note": "Tidak ditemukan pada SCImago Journal & Country Rank (berbasis Scopus) melalui penelusuran ISSN, 12 Desember 2026; tidak termasuk daftar 315 jurnal Indonesia pada data Scopus 2025."
     }
   },
   {
@@ -1412,10 +1412,10 @@ window.JOURNALS = [
       "sinta": "https://sinta.kemdiktisaintek.go.id/journals/profile/831"
     },
     "scopus": {
-      "status": "unknown",
+      "status": "no",
       "quartile": "",
       "source": "",
-      "note": "Belum ditemukan bukti terverifikasi dari SCImago/Scopus untuk entri ini."
+      "note": "Tidak ditemukan pada SCImago Journal & Country Rank (berbasis Scopus) melalui penelusuran ISSN, 12 Desember 2026; tidak termasuk daftar 315 jurnal Indonesia pada data Scopus 2025."
     }
   },
   {
@@ -1453,7 +1453,7 @@ window.JOURNALS = [
       "status": "yes",
       "quartile": "Q3",
       "source": "https://www.scimagojr.com/journalsearch.php?q=21101288925&tip=sid&clean=0",
-      "note": "SCImago Journal & Country Rank: SJR 2025, best quartile Q3; data berbasis Scopus."
+      "note": "SCImago Journal & Country Rank: SJR 2025 0.221, best quartile Q3; coverage 2021–2025. Data berbasis Scopus."
     }
   },
   {
@@ -1483,10 +1483,10 @@ window.JOURNALS = [
       "sinta": "https://sinta.kemdiktisaintek.go.id/journals/profile/3038"
     },
     "scopus": {
-      "status": "unknown",
+      "status": "no",
       "quartile": "",
       "source": "",
-      "note": "Belum ditemukan bukti terverifikasi dari SCImago/Scopus untuk entri ini."
+      "note": "Tidak ditemukan pada SCImago Journal & Country Rank (berbasis Scopus) melalui penelusuran ISSN, 12 Desember 2026; tidak termasuk daftar 315 jurnal Indonesia pada data Scopus 2025."
     }
   },
   {
@@ -1520,10 +1520,10 @@ window.JOURNALS = [
       "sinta": "https://sinta.kemdiktisaintek.go.id/journals/profile/8538"
     },
     "scopus": {
-      "status": "unknown",
+      "status": "no",
       "quartile": "",
       "source": "",
-      "note": "Belum ditemukan bukti terverifikasi dari SCImago/Scopus untuk entri ini."
+      "note": "Tidak ditemukan pada SCImago Journal & Country Rank (berbasis Scopus) melalui penelusuran ISSN, 12 Desember 2026; tidak termasuk daftar 315 jurnal Indonesia pada data Scopus 2025."
     }
   },
   {
@@ -1553,10 +1553,10 @@ window.JOURNALS = [
       "sinta": "https://sinta.kemdiktisaintek.go.id/journals/profile/10328"
     },
     "scopus": {
-      "status": "unknown",
+      "status": "no",
       "quartile": "",
       "source": "",
-      "note": "Belum ditemukan bukti terverifikasi dari SCImago/Scopus untuk entri ini."
+      "note": "Tidak ditemukan pada SCImago Journal & Country Rank (berbasis Scopus) melalui penelusuran ISSN, 12 Desember 2026; tidak termasuk daftar 315 jurnal Indonesia pada data Scopus 2025."
     }
   },
   {
@@ -1586,10 +1586,10 @@ window.JOURNALS = [
       "sinta": "https://sinta.kemdiktisaintek.go.id/journals/profile/4952"
     },
     "scopus": {
-      "status": "unknown",
+      "status": "no",
       "quartile": "",
       "source": "",
-      "note": "Belum ditemukan bukti terverifikasi dari SCImago/Scopus untuk entri ini."
+      "note": "Tidak ditemukan pada SCImago Journal & Country Rank (berbasis Scopus) melalui penelusuran ISSN, 12 Desember 2026; tidak termasuk daftar 315 jurnal Indonesia pada data Scopus 2025."
     }
   },
   {
@@ -1624,10 +1624,10 @@ window.JOURNALS = [
       "sinta": "https://sinta.kemdiktisaintek.go.id/journals/profile/1093"
     },
     "scopus": {
-      "status": "unknown",
+      "status": "no",
       "quartile": "",
       "source": "",
-      "note": "Belum ditemukan bukti terverifikasi dari SCImago/Scopus untuk entri ini."
+      "note": "Tidak ditemukan pada SCImago Journal & Country Rank (berbasis Scopus) melalui penelusuran ISSN, 12 Desember 2026; tidak termasuk daftar 315 jurnal Indonesia pada data Scopus 2025."
     }
   },
   {
@@ -1659,10 +1659,10 @@ window.JOURNALS = [
       "sinta": "https://sinta.kemdiktisaintek.go.id/journals/profile/10336"
     },
     "scopus": {
-      "status": "unknown",
+      "status": "no",
       "quartile": "",
       "source": "",
-      "note": "Belum ditemukan bukti terverifikasi dari SCImago/Scopus untuk entri ini."
+      "note": "Tidak ditemukan pada SCImago Journal & Country Rank (berbasis Scopus) melalui penelusuran ISSN, 12 Desember 2026; tidak termasuk daftar 315 jurnal Indonesia pada data Scopus 2025."
     }
   },
   {
@@ -1692,10 +1692,10 @@ window.JOURNALS = [
       "sinta": "https://sinta.kemdiktisaintek.go.id/journals/profile/15427"
     },
     "scopus": {
-      "status": "unknown",
+      "status": "no",
       "quartile": "",
       "source": "",
-      "note": "Belum ditemukan bukti terverifikasi dari SCImago/Scopus untuk entri ini."
+      "note": "Tidak ditemukan pada SCImago Journal & Country Rank (berbasis Scopus) melalui penelusuran ISSN, 12 Desember 2026; tidak termasuk daftar 315 jurnal Indonesia pada data Scopus 2025."
     }
   },
   {
@@ -1725,10 +1725,10 @@ window.JOURNALS = [
       "sinta": "https://sinta.kemdiktisaintek.go.id/journals/profile/15363"
     },
     "scopus": {
-      "status": "unknown",
+      "status": "no",
       "quartile": "",
       "source": "",
-      "note": "Belum ditemukan bukti terverifikasi dari SCImago/Scopus untuk entri ini."
+      "note": "Tidak ditemukan pada SCImago Journal & Country Rank (berbasis Scopus) melalui penelusuran ISSN, 12 Desember 2026; tidak termasuk daftar 315 jurnal Indonesia pada data Scopus 2025."
     }
   },
   {
@@ -1759,10 +1759,10 @@ window.JOURNALS = [
       "sinta": "https://sinta.kemdiktisaintek.go.id/journals/profile/3410"
     },
     "scopus": {
-      "status": "unknown",
+      "status": "no",
       "quartile": "",
       "source": "",
-      "note": "Belum ditemukan bukti terverifikasi dari SCImago/Scopus untuk entri ini."
+      "note": "Tidak ditemukan pada SCImago Journal & Country Rank (berbasis Scopus) melalui penelusuran ISSN, 12 Desember 2026; tidak termasuk daftar 315 jurnal Indonesia pada data Scopus 2025."
     }
   },
   {
@@ -1793,10 +1793,10 @@ window.JOURNALS = [
       "sinta": "https://sinta.kemdiktisaintek.go.id/journals/profile/89"
     },
     "scopus": {
-      "status": "unknown",
+      "status": "no",
       "quartile": "",
       "source": "",
-      "note": "Belum ditemukan bukti terverifikasi dari SCImago/Scopus untuk entri ini."
+      "note": "Tidak ditemukan pada SCImago Journal & Country Rank (berbasis Scopus) melalui penelusuran ISSN, 12 Desember 2026; tidak termasuk daftar 315 jurnal Indonesia pada data Scopus 2025."
     }
   },
   {
@@ -1828,10 +1828,10 @@ window.JOURNALS = [
       "sinta": "https://sinta.kemdiktisaintek.go.id/journals/profile/1197"
     },
     "scopus": {
-      "status": "unknown",
+      "status": "no",
       "quartile": "",
       "source": "",
-      "note": "Belum ditemukan bukti terverifikasi dari SCImago/Scopus untuk entri ini."
+      "note": "Tidak ditemukan pada SCImago Journal & Country Rank (berbasis Scopus) melalui penelusuran ISSN, 12 Desember 2026; tidak termasuk daftar 315 jurnal Indonesia pada data Scopus 2025."
     }
   },
   {
@@ -1863,10 +1863,10 @@ window.JOURNALS = [
     },
     "issueNote": "Terakhir terbit: Agustus 2025",
     "scopus": {
-      "status": "unknown",
+      "status": "no",
       "quartile": "",
       "source": "",
-      "note": "Belum ditemukan bukti terverifikasi dari SCImago/Scopus untuk entri ini."
+      "note": "Tidak ditemukan pada SCImago Journal & Country Rank (berbasis Scopus) melalui penelusuran ISSN, 12 Desember 2026; tidak termasuk daftar 315 jurnal Indonesia pada data Scopus 2025."
     }
   },
   {
@@ -1897,10 +1897,10 @@ window.JOURNALS = [
       "sinta": "https://sinta.kemdiktisaintek.go.id/journals/profile/3962"
     },
     "scopus": {
-      "status": "unknown",
+      "status": "no",
       "quartile": "",
       "source": "",
-      "note": "Belum ditemukan bukti terverifikasi dari SCImago/Scopus untuk entri ini."
+      "note": "Tidak ditemukan pada SCImago Journal & Country Rank (berbasis Scopus) melalui penelusuran ISSN, 12 Desember 2026; tidak termasuk daftar 315 jurnal Indonesia pada data Scopus 2025."
     }
   },
   {
@@ -1933,7 +1933,7 @@ window.JOURNALS = [
       "status": "yes",
       "quartile": "Q3",
       "source": "https://www.scimagojr.com/journalsearch.php?q=21101037310&tip=sid&clean=0",
-      "note": "SCImago Journal & Country Rank: SJR 2025, best quartile Q3; data berbasis Scopus."
+      "note": "SCImago Journal & Country Rank: SJR 2025 0.181, best quartile Q3; coverage 2015–2025. Data berbasis Scopus."
     }
   },
   {
@@ -1973,10 +1973,10 @@ window.JOURNALS = [
       "sinta": "https://sinta.kemdiktisaintek.go.id/journals/profile/3323"
     },
     "scopus": {
-      "status": "unknown",
+      "status": "no",
       "quartile": "",
       "source": "",
-      "note": "Belum ditemukan bukti terverifikasi dari SCImago/Scopus untuk entri ini."
+      "note": "Tidak ditemukan pada SCImago Journal & Country Rank (berbasis Scopus) melalui penelusuran ISSN, 12 Desember 2026; tidak termasuk daftar 315 jurnal Indonesia pada data Scopus 2025."
     }
   },
   {
@@ -2013,7 +2013,7 @@ window.JOURNALS = [
       "status": "discontinued",
       "quartile": "",
       "source": "https://www.scimagojr.com/journalsearch.php?q=21100256101&tip=sid&clean=0",
-      "note": "SCImago menandai jurnal ini discontinued; jangan dianggap sebagai indeksasi Scopus aktif."
+      "note": "SCImago Journal & Country Rank: discontinued in Scopus as of 2025; coverage 2011–2025. Jurnal ini tidak dihitung sebagai Scopus aktif."
     }
   },
   {
@@ -2043,16 +2043,16 @@ window.JOURNALS = [
       "sinta": "https://sinta.kemdiktisaintek.go.id/journals/profile/15407"
     },
     "scopus": {
-      "status": "unknown",
+      "status": "no",
       "quartile": "",
       "source": "",
-      "note": "Belum ditemukan bukti terverifikasi dari SCImago/Scopus untuk entri ini."
+      "note": "Tidak ditemukan pada SCImago Journal & Country Rank (berbasis Scopus) melalui penelusuran ISSN, 12 Desember 2026; tidak termasuk daftar 315 jurnal Indonesia pada data Scopus 2025."
     }
   }
 ];
 
 window.JOURNALS_META = {
-  "updatedAt": "2026-12-12T16:35:00+07:00",
+  "updatedAt": "2026-12-12T18:31:00+07:00",
   "timezone": "Asia/Jakarta",
   "timezoneLabel": "WIB"
 };
