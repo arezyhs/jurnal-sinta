@@ -1,0 +1,24 @@
+# Dependencies
+node_modules/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log
+
+# Test artifacts
+desktop-check.png
+
+# Local-only development artifacts (tidak disertakan di repo)
+/scrape/
+/scripts/*
+!/scripts/build-data.mjs
+!/scripts/extract-data.mjs
+!/scripts/README.md
+!/scripts/tools/
+!/scripts/tools/**
+
+# Sumber data lokal (hanya untuk build, tidak dipublikasikan)
+/data/journals.json
+/data/meta.json
